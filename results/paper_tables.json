@@ -1,0 +1,1301 @@
+{
+  "main_results": [
+    {
+      "dataset": "LeCaRD",
+      "method": "BM25",
+      "source_key": "bm25",
+      "replication": "deterministic",
+      "metrics": {
+        "map": {
+          "mean": 0.7682067208601319,
+          "seed_sample_sd": null
+        },
+        "ndcg@10": {
+          "mean": 0.6170933133902833,
+          "seed_sample_sd": null
+        },
+        "ndcg@20": {
+          "mean": 0.6648709266998386,
+          "seed_sample_sd": null
+        },
+        "ndcg@30": {
+          "mean": 0.7178051026187099,
+          "seed_sample_sd": null
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "Selected lexical",
+      "source_key": "selected_lexical",
+      "replication": "deterministic",
+      "metrics": {
+        "map": {
+          "mean": 0.8423233707973379,
+          "seed_sample_sd": null
+        },
+        "ndcg@10": {
+          "mean": 0.6823598442873444,
+          "seed_sample_sd": null
+        },
+        "ndcg@20": {
+          "mean": 0.7363797960840963,
+          "seed_sample_sd": null
+        },
+        "ndcg@30": {
+          "mean": 0.7824869110879332,
+          "seed_sample_sd": null
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "Charge-Jaccard",
+      "source_key": "charge_jaccard",
+      "replication": "deterministic",
+      "metrics": {
+        "map": {
+          "mean": 0.5077576215761549,
+          "seed_sample_sd": null
+        },
+        "ndcg@10": {
+          "mean": 0.5034016569402449,
+          "seed_sample_sd": null
+        },
+        "ndcg@20": {
+          "mean": 0.49628137518646626,
+          "seed_sample_sd": null
+        },
+        "ndcg@30": {
+          "mean": 0.5118098413264731,
+          "seed_sample_sd": null
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "LSE",
+      "source_key": "model",
+      "replication": "3 LSE seeds",
+      "metrics": {
+        "map": {
+          "mean": 0.7473031880446785,
+          "seed_sample_sd": 0.004600253124825256
+        },
+        "ndcg@10": {
+          "mean": 0.59223247093066,
+          "seed_sample_sd": 0.0112602157336245
+        },
+        "ndcg@20": {
+          "mean": 0.6389302062796095,
+          "seed_sample_sd": 0.00886232065423285
+        },
+        "ndcg@30": {
+          "mean": 0.6920631196930375,
+          "seed_sample_sd": 0.008122452375570648
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "Lexical + Charge",
+      "source_key": "selected_lexical_plus_charge",
+      "replication": "deterministic",
+      "metrics": {
+        "map": {
+          "mean": 0.8323414054591814,
+          "seed_sample_sd": null
+        },
+        "ndcg@10": {
+          "mean": 0.6995606875281387,
+          "seed_sample_sd": null
+        },
+        "ndcg@20": {
+          "mean": 0.7481121841826932,
+          "seed_sample_sd": null
+        },
+        "ndcg@30": {
+          "mean": 0.7917983868593025,
+          "seed_sample_sd": null
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "Lexical + LSE",
+      "source_key": "selected_lexical_plus_lse",
+      "replication": "3 LSE seeds",
+      "metrics": {
+        "map": {
+          "mean": 0.8486813744387883,
+          "seed_sample_sd": 0.017036134159972478
+        },
+        "ndcg@10": {
+          "mean": 0.6980210312140487,
+          "seed_sample_sd": 0.018752055201489516
+        },
+        "ndcg@20": {
+          "mean": 0.745705222746125,
+          "seed_sample_sd": 0.01810810706749472
+        },
+        "ndcg@30": {
+          "mean": 0.7900284330541505,
+          "seed_sample_sd": 0.020892516627022354
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "LexiCal (selected pipeline)",
+      "source_key": "lexical_calibrated",
+      "replication": "3 LSE seeds",
+      "metrics": {
+        "map": {
+          "mean": 0.8453868049138132,
+          "seed_sample_sd": 0.005869044458780254
+        },
+        "ndcg@10": {
+          "mean": 0.7092225203505259,
+          "seed_sample_sd": 0.004171820816314948
+        },
+        "ndcg@20": {
+          "mean": 0.7521944190391509,
+          "seed_sample_sd": 0.0019416688040374743
+        },
+        "ndcg@30": {
+          "mean": 0.7979128700872332,
+          "seed_sample_sd": 0.0029787471194674536
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "BM25",
+      "source_key": "bm25",
+      "replication": "deterministic",
+      "metrics": {
+        "map": {
+          "mean": 0.7373507256076763,
+          "seed_sample_sd": null
+        },
+        "ndcg@10": {
+          "mean": 0.6460373745565595,
+          "seed_sample_sd": null
+        },
+        "ndcg@20": {
+          "mean": 0.6387019567968265,
+          "seed_sample_sd": null
+        },
+        "ndcg@30": {
+          "mean": 0.6468491391372395,
+          "seed_sample_sd": null
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "Selected lexical",
+      "source_key": "bm25",
+      "replication": "deterministic",
+      "metrics": {
+        "map": {
+          "mean": 0.7373507256076763,
+          "seed_sample_sd": null
+        },
+        "ndcg@10": {
+          "mean": 0.6460373745565595,
+          "seed_sample_sd": null
+        },
+        "ndcg@20": {
+          "mean": 0.6387019567968265,
+          "seed_sample_sd": null
+        },
+        "ndcg@30": {
+          "mean": 0.6468491391372395,
+          "seed_sample_sd": null
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "Charge-Jaccard",
+      "source_key": "charge_jaccard",
+      "replication": "deterministic",
+      "metrics": {
+        "map": {
+          "mean": 0.4774977862838719,
+          "seed_sample_sd": null
+        },
+        "ndcg@10": {
+          "mean": 0.3965329164685382,
+          "seed_sample_sd": null
+        },
+        "ndcg@20": {
+          "mean": 0.42076307353091497,
+          "seed_sample_sd": null
+        },
+        "ndcg@30": {
+          "mean": 0.45343377636969395,
+          "seed_sample_sd": null
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "LSE",
+      "source_key": "model",
+      "replication": "3 LSE seeds",
+      "metrics": {
+        "map": {
+          "mean": 0.6143290472986552,
+          "seed_sample_sd": 0.016632203467818022
+        },
+        "ndcg@10": {
+          "mean": 0.56889123334594,
+          "seed_sample_sd": 0.01946202556575923
+        },
+        "ndcg@20": {
+          "mean": 0.568325345584387,
+          "seed_sample_sd": 0.016395384192095873
+        },
+        "ndcg@30": {
+          "mean": 0.5829620859120718,
+          "seed_sample_sd": 0.015472850735235499
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "Lexical + Charge",
+      "source_key": "fusion_bm25_charge_jaccard",
+      "replication": "deterministic",
+      "metrics": {
+        "map": {
+          "mean": 0.7926488327207896,
+          "seed_sample_sd": null
+        },
+        "ndcg@10": {
+          "mean": 0.7599854702438815,
+          "seed_sample_sd": null
+        },
+        "ndcg@20": {
+          "mean": 0.7523439390215992,
+          "seed_sample_sd": null
+        },
+        "ndcg@30": {
+          "mean": 0.7498861068734224,
+          "seed_sample_sd": null
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "Lexical + LSE",
+      "source_key": "fusion_bm25_model",
+      "replication": "3 LSE seeds",
+      "metrics": {
+        "map": {
+          "mean": 0.752946424757086,
+          "seed_sample_sd": 0.0058554727652607025
+        },
+        "ndcg@10": {
+          "mean": 0.7058159883566123,
+          "seed_sample_sd": 0.002833746280063059
+        },
+        "ndcg@20": {
+          "mean": 0.6979184529019292,
+          "seed_sample_sd": 0.005777446561540411
+        },
+        "ndcg@30": {
+          "mean": 0.700008611805742,
+          "seed_sample_sd": 0.003733626309757762
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "LexiCal (selected pipeline)",
+      "source_key": "validation_selected_pipeline",
+      "replication": "deterministic",
+      "metrics": {
+        "map": {
+          "mean": 0.7926488327207896,
+          "seed_sample_sd": null
+        },
+        "ndcg@10": {
+          "mean": 0.7599854702438815,
+          "seed_sample_sd": null
+        },
+        "ndcg@20": {
+          "mean": 0.7523439390215992,
+          "seed_sample_sd": null
+        },
+        "ndcg@30": {
+          "mean": 0.7498861068734224,
+          "seed_sample_sd": null
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "Cross-Encoder",
+      "source_key": "ce",
+      "replication": "single training seed",
+      "metrics": {
+        "map": {
+          "mean": 0.8695328473079365,
+          "seed_sample_sd": null,
+          "fold_sample_sd": 0.014797759165622155
+        },
+        "ndcg@10": {
+          "mean": 0.6798103357274315,
+          "seed_sample_sd": null,
+          "fold_sample_sd": 0.012911659133760179
+        },
+        "ndcg@20": {
+          "mean": 0.7348064990728093,
+          "seed_sample_sd": null,
+          "fold_sample_sd": 0.014551134835878488
+        },
+        "ndcg@30": {
+          "mean": 0.7942535600064913,
+          "seed_sample_sd": null,
+          "fold_sample_sd": 0.015821027891920754
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "SAILER (zero-shot)",
+      "source_key": "sailer",
+      "replication": "zero-shot",
+      "metrics": {
+        "map": {
+          "mean": 0.8593673918004062,
+          "seed_sample_sd": null,
+          "fold_sample_sd": 0.016483808395905433
+        },
+        "ndcg@10": {
+          "mean": 0.7355301389688915,
+          "seed_sample_sd": null,
+          "fold_sample_sd": 0.025579256956502636
+        },
+        "ndcg@20": {
+          "mean": 0.7717828157570996,
+          "seed_sample_sd": null,
+          "fold_sample_sd": 0.022761378385830172
+        },
+        "ndcg@30": {
+          "mean": 0.8213079225893222,
+          "seed_sample_sd": null,
+          "fold_sample_sd": 0.023324215503409636
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "Cross-Encoder",
+      "source_key": "ce",
+      "replication": "single training seed",
+      "metrics": {
+        "map": {
+          "mean": 0.7372239325948876,
+          "seed_sample_sd": null
+        },
+        "ndcg@10": {
+          "mean": 0.6569673274811292,
+          "seed_sample_sd": null
+        },
+        "ndcg@20": {
+          "mean": 0.6612430763944123,
+          "seed_sample_sd": null
+        },
+        "ndcg@30": {
+          "mean": 0.663386332434912,
+          "seed_sample_sd": null
+        }
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "SAILER (zero-shot)",
+      "source_key": "sailer",
+      "replication": "zero-shot",
+      "metrics": {
+        "map": {
+          "mean": 0.6127806482728001,
+          "seed_sample_sd": null
+        },
+        "ndcg@10": {
+          "mean": 0.5855209309424322,
+          "seed_sample_sd": null
+        },
+        "ndcg@20": {
+          "mean": 0.5790079114602766,
+          "seed_sample_sd": null
+        },
+        "ndcg@30": {
+          "mean": 0.5878209311300927,
+          "seed_sample_sd": null
+        }
+      }
+    }
+  ],
+  "per_seed_results": [
+    {
+      "dataset": "LeCaRD",
+      "method": "LSE",
+      "seed": 42,
+      "metrics": {
+        "map": 0.7523387307997281,
+        "ndcg@10": 0.5998521476252612,
+        "ndcg@20": 0.6472277807901177,
+        "ndcg@30": 0.7004595807754412
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "Lexical + LSE",
+      "seed": 42,
+      "metrics": {
+        "map": 0.8580540615516423,
+        "ndcg@10": 0.7110877055100192,
+        "ndcg@20": 0.757618514558662,
+        "ndcg@30": 0.8015152871270906
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "LexiCal",
+      "seed": 42,
+      "metrics": {
+        "map": 0.8467189735752377,
+        "ndcg@10": 0.7073327179677517,
+        "ndcg@20": 0.7513195914988389,
+        "ndcg@30": 0.7993042469736208
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "LSE",
+      "seed": 43,
+      "metrics": {
+        "map": 0.7462499338859038,
+        "ndcg@10": 0.5975466587598935,
+        "ndcg@20": 0.639968269736528,
+        "ndcg@30": 0.6914841174621489
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "Lexical + LSE",
+      "seed": 43,
+      "metrics": {
+        "map": 0.8290168995125947,
+        "ndcg@10": 0.6765348986280199,
+        "ndcg@20": 0.7248670900119265,
+        "ndcg@30": 0.7659128426001447
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "LexiCal",
+      "seed": 43,
+      "metrics": {
+        "map": 0.8389661851672504,
+        "ndcg@10": 0.7063300299618179,
+        "ndcg@20": 0.7508440729469076,
+        "ndcg@30": 0.7944930327546145
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "LSE",
+      "seed": 44,
+      "metrics": {
+        "map": 0.7433208994484037,
+        "ndcg@10": 0.5792986064068254,
+        "ndcg@20": 0.6295945683121827,
+        "ndcg@30": 0.6842456608415224
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "Lexical + LSE",
+      "seed": 44,
+      "metrics": {
+        "map": 0.8589731622521279,
+        "ndcg@10": 0.7064404895041071,
+        "ndcg@20": 0.7546300636677867,
+        "ndcg@30": 0.8026571694352163
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "LexiCal",
+      "seed": 44,
+      "metrics": {
+        "map": 0.8504752559989515,
+        "ndcg@10": 0.714004813122008,
+        "ndcg@20": 0.7544195926717062,
+        "ndcg@30": 0.7999413305334645
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "LSE",
+      "seed": 42,
+      "metrics": {
+        "map": 0.5977775780305501,
+        "ndcg@10": 0.5513215073422965,
+        "ndcg@20": 0.5507889360933412,
+        "ndcg@30": 0.5677822739604774
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "Lexical + LSE",
+      "seed": 42,
+      "metrics": {
+        "map": 0.7548326844191665,
+        "ndcg@10": 0.703882463934182,
+        "ndcg@20": 0.6967649658527374,
+        "ndcg@30": 0.699108027763872
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "LexiCal",
+      "seed": 42,
+      "metrics": {
+        "map": 0.7926488327207896,
+        "ndcg@10": 0.7599854702438815,
+        "ndcg@20": 0.7523439390215992,
+        "ndcg@30": 0.7498861068734224
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "LSE",
+      "seed": 43,
+      "metrics": {
+        "map": 0.6141687377771141,
+        "ndcg@10": 0.5655414770607825,
+        "ndcg@20": 0.5709158177824296,
+        "ndcg@30": 0.5823917779378212
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "Lexical + LSE",
+      "seed": 43,
+      "metrics": {
+        "map": 0.7576262905396057,
+        "ndcg@10": 0.7090688455922458,
+        "ndcg@20": 0.704185626066892,
+        "ndcg@30": 0.7041101606936424
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "LexiCal",
+      "seed": 43,
+      "metrics": {
+        "map": 0.7926488327207896,
+        "ndcg@10": 0.7599854702438815,
+        "ndcg@20": 0.7523439390215992,
+        "ndcg@30": 0.7498861068734224
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "LSE",
+      "seed": 44,
+      "metrics": {
+        "map": 0.6310408260883015,
+        "ndcg@10": 0.5898107156347413,
+        "ndcg@20": 0.5832712828773902,
+        "ndcg@30": 0.5987122058379166
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "Lexical + LSE",
+      "seed": 44,
+      "metrics": {
+        "map": 0.7463802993124856,
+        "ndcg@10": 0.7044966555434091,
+        "ndcg@20": 0.6928047667861583,
+        "ndcg@30": 0.6968076469597115
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "LexiCal",
+      "seed": 44,
+      "metrics": {
+        "map": 0.7926488327207896,
+        "ndcg@10": 0.7599854702438815,
+        "ndcg@20": 0.7523439390215992,
+        "ndcg@30": 0.7498861068734224
+      }
+    }
+  ],
+  "selected_configurations": [
+    {
+      "dataset": "LeCaRD",
+      "seed": 42,
+      "fold": 1,
+      "method": "fusion_tfidf_model",
+      "weights": {
+        "tfidf": 0.55,
+        "lse": 0.45
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 42,
+      "fold": 2,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.35,
+        "charge": 0.15,
+        "lse": 0.5
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 42,
+      "fold": 3,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.45,
+        "charge": 0.15,
+        "lse": 0.4
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 42,
+      "fold": 4,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.1,
+        "charge": 0.05,
+        "lse": 0.85
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 42,
+      "fold": 5,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.45,
+        "charge": 0.15,
+        "lse": 0.4
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 43,
+      "fold": 1,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.5,
+        "charge": 0.1,
+        "lse": 0.4
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 43,
+      "fold": 2,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.25,
+        "charge": 0.3,
+        "lse": 0.45
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 43,
+      "fold": 3,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.55,
+        "charge": 0.2,
+        "lse": 0.25
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 43,
+      "fold": 4,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.1,
+        "charge": 0.05,
+        "lse": 0.85
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 43,
+      "fold": 5,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.35,
+        "charge": 0.15,
+        "lse": 0.5
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 44,
+      "fold": 1,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.65,
+        "charge": 0.05,
+        "lse": 0.3
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 44,
+      "fold": 2,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.3,
+        "charge": 0.15,
+        "lse": 0.55
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 44,
+      "fold": 3,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.25,
+        "charge": 0.15,
+        "lse": 0.6
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 44,
+      "fold": 4,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.2,
+        "charge": 0.1,
+        "lse": 0.7
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "seed": 44,
+      "fold": 5,
+      "method": "fusion_tfidf_charge_jaccard_model",
+      "weights": {
+        "tfidf": 0.5,
+        "charge": 0.1,
+        "lse": 0.4
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "seed": 42,
+      "fold": 1,
+      "method": "fusion_bm25_charge_jaccard",
+      "weights": {
+        "bm25": 0.55,
+        "charge": 0.45
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "seed": 43,
+      "fold": 1,
+      "method": "fusion_bm25_charge_jaccard",
+      "weights": {
+        "bm25": 0.55,
+        "charge": 0.45
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "seed": 44,
+      "fold": 1,
+      "method": "fusion_bm25_charge_jaccard",
+      "weights": {
+        "bm25": 0.55,
+        "charge": 0.45
+      }
+    }
+  ],
+  "main_paired_statistics": [
+    {
+      "dataset": "LeCaRD",
+      "metric": "map",
+      "delta": 0.0030634341164752507,
+      "ci95": [
+        -0.01835461908450517,
+        0.023647975401055867
+      ],
+      "p_holm": 0.7809609519524023,
+      "reject": false,
+      "family_size": 4,
+      "source": "D:\\\u6848\u4f8b\u5339\u914d\u5de5\u4f5c\\LSE\u8bba\u6587\\\u5f85\u6838\u67e5\u7ed3\u679c\\lecard_main_comparison_statistics_20261120\\analysis.json"
+    },
+    {
+      "dataset": "LeCaRD",
+      "metric": "ndcg@10",
+      "delta": 0.02686267606318144,
+      "ci95": [
+        -0.0026420738122294694,
+        0.055205001768490435
+      ],
+      "p_holm": 0.3157842107894605,
+      "reject": false,
+      "family_size": 4,
+      "source": "D:\\\u6848\u4f8b\u5339\u914d\u5de5\u4f5c\\LSE\u8bba\u6587\\\u5f85\u6838\u67e5\u7ed3\u679c\\lecard_main_comparison_statistics_20261120\\analysis.json"
+    },
+    {
+      "dataset": "LeCaRD",
+      "metric": "ndcg@20",
+      "delta": 0.015814622955054602,
+      "ci95": [
+        -0.00949298006560523,
+        0.03963710240088213
+      ],
+      "p_holm": 0.5350232488375581,
+      "reject": false,
+      "family_size": 4,
+      "source": "D:\\\u6848\u4f8b\u5339\u914d\u5de5\u4f5c\\LSE\u8bba\u6587\\\u5f85\u6838\u67e5\u7ed3\u679c\\lecard_main_comparison_statistics_20261120\\analysis.json"
+    },
+    {
+      "dataset": "LeCaRD",
+      "metric": "ndcg@30",
+      "delta": 0.015425958999300092,
+      "ci95": [
+        -0.006288889312102892,
+        0.03647603748867986
+      ],
+      "p_holm": 0.5350232488375581,
+      "reject": false,
+      "family_size": 4,
+      "source": "D:\\\u6848\u4f8b\u5339\u914d\u5de5\u4f5c\\LSE\u8bba\u6587\\\u5f85\u6838\u67e5\u7ed3\u679c\\lecard_main_comparison_statistics_20261120\\analysis.json"
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "metric": "map",
+      "delta": 0.05529810711311316,
+      "ci95": [
+        0.02999792636030457,
+        0.08165044204114079
+      ],
+      "p_holm": 0.00119994000299985,
+      "reject": true,
+      "family_size": 24,
+      "source": "D:\\\u6848\u4f8b\u5339\u914d\u5de5\u4f5c\\LSE\u8bba\u6587\\\u5f85\u6838\u67e5\u7ed3\u679c\\lecardv2_disjoint_statistics_20261116\\analysis.json"
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "metric": "ndcg@10",
+      "delta": 0.11394809568732202,
+      "ci95": [
+        0.08418427665351058,
+        0.14565370455996254
+      ],
+      "p_holm": 0.00119994000299985,
+      "reject": true,
+      "family_size": 24,
+      "source": "D:\\\u6848\u4f8b\u5339\u914d\u5de5\u4f5c\\LSE\u8bba\u6587\\\u5f85\u6838\u67e5\u7ed3\u679c\\lecardv2_disjoint_statistics_20261116\\analysis.json"
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "metric": "ndcg@20",
+      "delta": 0.11364198222477273,
+      "ci95": [
+        0.08495540788725486,
+        0.14374985187982287
+      ],
+      "p_holm": 0.00119994000299985,
+      "reject": true,
+      "family_size": 24,
+      "source": "D:\\\u6848\u4f8b\u5339\u914d\u5de5\u4f5c\\LSE\u8bba\u6587\\\u5f85\u6838\u67e5\u7ed3\u679c\\lecardv2_disjoint_statistics_20261116\\analysis.json"
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "metric": "ndcg@30",
+      "delta": 0.10303696773618279,
+      "ci95": [
+        0.07534756401236649,
+        0.13227558674924692
+      ],
+      "p_holm": 0.00119994000299985,
+      "reject": true,
+      "family_size": 24,
+      "source": "D:\\\u6848\u4f8b\u5339\u914d\u5de5\u4f5c\\LSE\u8bba\u6587\\\u5f85\u6838\u67e5\u7ed3\u679c\\lecardv2_disjoint_statistics_20261116\\analysis.json"
+    }
+  ],
+  "online_cost": [
+    {
+      "dataset": "LeCaRD",
+      "method": "TF-IDF",
+      "timed_seed": 43,
+      "device": "CPU",
+      "batch_seconds": 0.11012021665616581,
+      "batch_ms_per_query": 1.0291609033286524,
+      "pairs_per_second": 97329.99376005025,
+      "ratio_to_lexical": 1.0,
+      "shared_rss_gib": 2.99505615234375,
+      "shared_cuda_allocated_gib": 0.40469980239868164,
+      "shared_cuda_reserved_gib": 41.37109375,
+      "timing_sd_scope": "Three technical repeats separately per fold",
+      "fold_repeat_sample_sd_seconds": [
+        0.00010654377326909734,
+        0.00039716307826043363,
+        0.00023126657672205652,
+        0.00021163171194033348,
+        0.0001903784083598814
+      ],
+      "same_seed_metrics": {
+        "map": 0.842323370797338,
+        "ndcg@10": 0.6823598442873444,
+        "ndcg@20": 0.7363797960840963,
+        "ndcg@30": 0.7824869110879332
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "TF-IDF + Charge",
+      "timed_seed": 43,
+      "device": "CPU",
+      "batch_seconds": 0.11546941443036,
+      "batch_ms_per_query": 1.079153405891215,
+      "pairs_per_second": 92821.11676823357,
+      "ratio_to_lexical": 1.0485759830176895,
+      "shared_rss_gib": 2.99505615234375,
+      "shared_cuda_allocated_gib": 0.40469980239868164,
+      "shared_cuda_reserved_gib": 41.37109375,
+      "timing_sd_scope": "Three technical repeats separately per fold",
+      "fold_repeat_sample_sd_seconds": [
+        0.0009131400847954002,
+        0.0011413793410289888,
+        0.0012375306512915655,
+        0.001137680981974582,
+        0.001211468381976891
+      ],
+      "same_seed_metrics": {
+        "map": 0.8323414054591816,
+        "ndcg@10": 0.6995606875281388,
+        "ndcg@20": 0.7481121841826932,
+        "ndcg@30": 0.7917983868593026
+      }
+    },
+    {
+      "dataset": "LeCaRD",
+      "method": "LexiCal (with LSE)",
+      "timed_seed": 43,
+      "device": "CPU + CUDA",
+      "batch_seconds": 1597.173537638931,
+      "batch_ms_per_query": 14926.855491952627,
+      "pairs_per_second": 6.710604544478116,
+      "ratio_to_lexical": 14503.908420611546,
+      "shared_rss_gib": 2.99505615234375,
+      "shared_cuda_allocated_gib": 25.574305534362793,
+      "shared_cuda_reserved_gib": 41.37109375,
+      "timing_sd_scope": "Three technical repeats separately per fold",
+      "fold_repeat_sample_sd_seconds": [
+        0.2062039009793489,
+        0.11999454242926248,
+        0.3667306475351761,
+        0.03321553848488873,
+        0.10490690290607514
+      ],
+      "same_seed_metrics": {
+        "map": 0.8389661851672506,
+        "ndcg@10": 0.7063300299618179,
+        "ndcg@20": 0.7508440729469077,
+        "ndcg@30": 0.7944930327546145
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "BM25",
+      "timed_seed": 43,
+      "device": "CPU",
+      "batch_seconds": 1.568097817672727,
+      "batch_ms_per_query": 9.800611360454543,
+      "pairs_per_second": 10193.879374007382,
+      "ratio_to_lexical": 1.0,
+      "shared_rss_gib": 2.1092681884765625,
+      "shared_cuda_allocated_gib": null,
+      "shared_cuda_reserved_gib": null,
+      "timing_sd_scope": "Three technical repeats of the full test batch",
+      "batch_seconds_sample_sd": 0.012535895668453744,
+      "same_seed_metrics": {
+        "map": 0.7373507256076763,
+        "ndcg@10": 0.6460373745565595,
+        "ndcg@20": 0.6387019567968266,
+        "ndcg@30": 0.6468491391372395
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "Charge-Jaccard",
+      "timed_seed": 43,
+      "device": "CPU",
+      "batch_seconds": 0.014834896700146297,
+      "batch_ms_per_query": 0.09271810437591435,
+      "pairs_per_second": 1077526.8829369307,
+      "ratio_to_lexical": 0.009460440881273163,
+      "shared_rss_gib": 2.1092681884765625,
+      "shared_cuda_allocated_gib": null,
+      "shared_cuda_reserved_gib": null,
+      "timing_sd_scope": "Three technical repeats of the full test batch",
+      "batch_seconds_sample_sd": 0.00037195576719534765,
+      "same_seed_metrics": {
+        "map": 0.47749778628387196,
+        "ndcg@10": 0.3965329164685382,
+        "ndcg@20": 0.42076307353091497,
+        "ndcg@30": 0.45343377636969395
+      }
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "method": "LexiCal (BM25 + Charge)",
+      "timed_seed": 43,
+      "device": "CPU",
+      "batch_seconds": 1.581248021684587,
+      "batch_ms_per_query": 9.882800135528669,
+      "pairs_per_second": 10109.103556676919,
+      "ratio_to_lexical": 1.0083860865461676,
+      "shared_rss_gib": 2.1092681884765625,
+      "shared_cuda_allocated_gib": null,
+      "shared_cuda_reserved_gib": null,
+      "timing_sd_scope": "Three technical repeats of the full test batch",
+      "batch_seconds_sample_sd": 0.007732834495119372,
+      "same_seed_metrics": {
+        "map": 0.7926488327207896,
+        "ndcg@10": 0.7599854702438815,
+        "ndcg@20": 0.7523439390215992,
+        "ndcg@30": 0.7498861068734224
+      }
+    }
+  ],
+  "offline_preparation": [
+    {
+      "dataset": "LeCaRD",
+      "stage": "case_scan_legacy_text_and_charge_sets",
+      "fold": null,
+      "seconds": 1.14015911903698,
+      "shared_rss_peak_gib": 0.552154541015625
+    },
+    {
+      "dataset": "LeCaRD",
+      "stage": "global_tfidf_index_build",
+      "fold": null,
+      "seconds": 6.070596737088636,
+      "shared_rss_peak_gib": 0.9024200439453125
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "stage": "case_scan_legacy_text_and_charge_sets",
+      "fold": null,
+      "seconds": 1.9081926229409873,
+      "shared_rss_peak_gib": 0.06688308715820312
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "stage": "candidate_tokenization",
+      "fold": null,
+      "seconds": 2.1895797970937565,
+      "shared_rss_peak_gib": 1.7221527099609375
+    },
+    {
+      "dataset": "LeCaRDv2",
+      "stage": "test_split_bm25_index_build",
+      "fold": null,
+      "seconds": 2.484448476927355,
+      "shared_rss_peak_gib": 2.1281051635742188
+    },
+    {
+      "dataset": "LeCaRD",
+      "stage": "model_load",
+      "fold": 1,
+      "seconds": 1.585020020022057,
+      "shared_rss_peak_gib": 1.7230873107910156
+    },
+    {
+      "dataset": "LeCaRD",
+      "stage": "dataset_preparation",
+      "fold": 1,
+      "seconds": 7.805774171021767,
+      "shared_rss_peak_gib": 1.9445457458496094
+    },
+    {
+      "dataset": "LeCaRD",
+      "stage": "model_load",
+      "fold": 2,
+      "seconds": 0.76488956308458,
+      "shared_rss_peak_gib": 2.809581756591797
+    },
+    {
+      "dataset": "LeCaRD",
+      "stage": "dataset_preparation",
+      "fold": 2,
+      "seconds": 9.153349605971016,
+      "shared_rss_peak_gib": 2.9931373596191406
+    },
+    {
+      "dataset": "LeCaRD",
+      "stage": "model_load",
+      "fold": 3,
+      "seconds": 0.6923990220529959,
+      "shared_rss_peak_gib": 2.754474639892578
+    },
+    {
+      "dataset": "LeCaRD",
+      "stage": "dataset_preparation",
+      "fold": 3,
+      "seconds": 11.244597453041933,
+      "shared_rss_peak_gib": 2.799976348876953
+    },
+    {
+      "dataset": "LeCaRD",
+      "stage": "model_load",
+      "fold": 4,
+      "seconds": 0.7019610649440438,
+      "shared_rss_peak_gib": 2.7632827758789062
+    },
+    {
+      "dataset": "LeCaRD",
+      "stage": "dataset_preparation",
+      "fold": 4,
+      "seconds": 8.787866002996452,
+      "shared_rss_peak_gib": 2.8351669311523438
+    },
+    {
+      "dataset": "LeCaRD",
+      "stage": "model_load",
+      "fold": 5,
+      "seconds": 0.6985548249213025,
+      "shared_rss_peak_gib": 2.7723770141601562
+    },
+    {
+      "dataset": "LeCaRD",
+      "stage": "dataset_preparation",
+      "fold": 5,
+      "seconds": 11.888293722993694,
+      "shared_rss_peak_gib": 2.8207435607910156
+    }
+  ],
+  "candidate_pools": {
+    "LeCaRD": {
+      "query_count": 107,
+      "pair_count": 10718,
+      "unique_candidate_count": 9088,
+      "candidates_per_query_min": 100,
+      "candidates_per_query_max": 103
+    },
+    "LeCaRDv2": {
+      "query_count": 160,
+      "pair_count": 15985,
+      "unique_candidate_count": 13756,
+      "candidates_per_query_min": 97,
+      "candidates_per_query_max": 100
+    }
+  },
+  "query_roles": {
+    "LeCaRD": [
+      {
+        "fold": 1,
+        "train": 65,
+        "early_stop": 10,
+        "calibration": 10,
+        "test": 22
+      },
+      {
+        "fold": 2,
+        "train": 65,
+        "early_stop": 10,
+        "calibration": 10,
+        "test": 22
+      },
+      {
+        "fold": 3,
+        "train": 66,
+        "early_stop": 10,
+        "calibration": 10,
+        "test": 21
+      },
+      {
+        "fold": 4,
+        "train": 66,
+        "early_stop": 10,
+        "calibration": 10,
+        "test": 21
+      },
+      {
+        "fold": 5,
+        "train": 66,
+        "early_stop": 10,
+        "calibration": 10,
+        "test": 21
+      }
+    ],
+    "LeCaRDv2": {
+      "train": 576,
+      "early_stop": 32,
+      "calibration": 32,
+      "test": 160
+    }
+  },
+  "hardware": {
+    "LeCaRD": {
+      "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+      "logical_cpu_count": 32,
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "gpu_total_memory_bytes": 50864390144,
+      "cuda_runtime": "12.4",
+      "cpu_threads": 1,
+      "tf32_matmul": false,
+      "tf32_cudnn": false
+    },
+    "LeCaRDv2": {
+      "cpu": "AMD Ryzen 9 7950X 16-Core Processor",
+      "logical_cpu_count": 32,
+      "cpu_threads": 1,
+      "gpu_used": false
+    },
+    "nvidia_smi": {
+      "index": 0,
+      "name": "NVIDIA GeForce RTX 4090",
+      "memory_total_mib": 49140,
+      "memory_total_gib": 47.98828125,
+      "driver_version": "580.178.04"
+    }
+  },
+  "source_paths": {
+    "lecard_seeds": "analysis.json",
+    "v2_seeds": "analysis.json",
+    "lecard_ce": "analysis.json",
+    "lecard_sailer": "analysis.json",
+    "v2_ce": "analysis.json",
+    "v2_sailer": "analysis.json",
+    "lecard_tests": "analysis.json",
+    "v2_tests": "analysis.json",
+    "lecard_cost": "analysis.json"
+  },
+  "new_significance_tests_performed": false,
+  "training_performed": false,
+  "source_sha256": {
+    "unified_experiment_tables_20261122/tables.json": "81e14a146cac73a307a8914436d6795597d8abc424ed8ebbb2f4ff112fcbc663"
+  }
+}

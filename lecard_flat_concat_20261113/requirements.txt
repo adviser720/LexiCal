@@ -1,0 +1,5 @@
+torch>=2.1
+transformers>=4.40
+scikit-learn>=1.3
+tqdm>=4.66
+jieba>=0.42.1

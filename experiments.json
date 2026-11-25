@@ -1,0 +1,41 @@
+{
+  "lecard_seed42": {
+    "script": "lecard_nested_cv_runtime_20261111/lecard_nested_cv/run_lecard_nested_cv.py"
+  },
+  "lecard_repeat": {
+    "script": "lecard_seed_repeats_20261119/run_lecard_seed_repeat.py"
+  },
+  "lecardv2_lse": {
+    "script": "lecardv2_disjoint_validation_20261115/run_lecardv2_disjoint_validation.py"
+  },
+  "lecard_facts": {
+    "script": "lecard_flat_facts_20261114/run_lecard_nested_cv.py"
+  },
+  "lecard_charges_flat": {
+    "script": "lecard_flat_concat_20261113/run_lecard_nested_cv.py"
+  },
+  "lecard_no_interaction": {
+    "script": "lecard_no_interaction_20261113/run_lecard_nested_cv.py"
+  },
+  "lecard_cross_encoder": {
+    "script": "lecard_cross_encoder_20261114/run_cross_encoder_nested_cv.py"
+  },
+  "lecardv2_cross_encoder": {
+    "script": "lecardv2_cross_encoder_20261118/run_cross_encoder_lecardv2.py"
+  },
+  "lecard_sailer": {
+    "script": "lecard_sailer_20261114/eval_sailer_locked_cv.py"
+  },
+  "lecardv2_sailer": {
+    "script": "lecardv2_sailer_20261118/run_sailer_lecardv2.py"
+  },
+  "lecard_lexical_preflight": {
+    "script": "lecard_cost_benchmark_20261120/run_lexical_preflight.py"
+  },
+  "lecard_cost": {
+    "script": "lecard_cost_benchmark_20261120/run_lecard_cost_benchmark.py"
+  },
+  "lecardv2_cost": {
+    "script": "lecardv2_cost_benchmark_20261122/run_lecardv2_cost_benchmark.py"
+  }
+}

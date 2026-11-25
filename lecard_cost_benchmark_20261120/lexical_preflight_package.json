@@ -1,0 +1,25 @@
+{
+  "protocol": "lecard_cpu_lexical_reconstruction_diagnostic_v1",
+  "file_sha256": {
+    "run_lecard_cost_benchmark.py": "84e98cb71e9c548c41aa744a5d745707958d951f0869e68436df9f1b98ebf566",
+    "reference.json": "79c4c8d76b1573dc7c21bfca6e913ad64617a557c7b66a44fe3a5b1f788d4e26",
+    "使用说明.md": "a15f51de8b038646ea4f7912cbf3b89b5b7d9480aa610630db9899171276c48e",
+    "run_lecard_nested_cv.py": "506eeb914468ab743dfca5635747b0799ff904c48b34dfa7b6fdd6d804b340c2",
+    "train_lse.py": "2f6bcefbc6bfc32ea5a44e34a6c1519753f016886b489b19bee1e20d175b1a80",
+    "eval_fusion.py": "17f06e5ff54443d381616e2d7c0b48f733d0cebfd2f051a18081d4d7649b1738",
+    "recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "config.py": "8c2832822760a9b940be43ab23f72d56b3a9edfb97622be774d888d0d897d0d4",
+    "data.py": "e553b6e2cbc818962feea3023e38ab1300c61bff071db919133342615f3437e0",
+    "lse_model.py": "b95fa73943d732899ff33630e1d3b2c64fc4e8e7e2d852102ff74a888052b6ce",
+    "losses.py": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+    "schema.py": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+    "checkpoint_init.py": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+    "package.json": "135a82f4c5b2941a20fe83290f50fc206465071bef4f7b04477ee34c86a82cc6",
+    "run_lexical_preflight.py": "a0687156dfe57d531cbbb6caa23d00b1c2193d20a8299f541059c4c793326716",
+    "词汇预检说明.md": "57a83b5f3757293baafef65ff36f1ba4e0dbcedc5387a744354b5d4744e09def"
+  },
+  "original_benchmark_package_sha256": "135a82f4c5b2941a20fe83290f50fc206465071bef4f7b04477ee34c86a82cc6",
+  "server_lexical_check_performed": false,
+  "gpu_benchmark_performed": false,
+  "known_local_reconstruction_discrepancy": true
+}

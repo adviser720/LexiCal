@@ -1,0 +1,1408 @@
+{
+  "release_version": "1.0.0",
+  "release_date": "2026-11-25",
+  "file_sha256": {
+    ".gitattributes": "f70093cf674eaa2f30198f4587a17399b09cbeb541084d05965f6691d8b0304a",
+    ".gitignore": "cc59d518f11e4610c72af5447e265d28c47df4d7b5d15a63663b3088f005ba54",
+    "analysis_statistics.py": "bc2b2a6809c66be4368abcd24ceeebf60f438f587af1575cd66def88a9e4e3e5",
+    "analyze_release.py": "7e0b8042890f215d8bea95fe19291466ef0a3e7dc6caee27ce6c02a809f734d4",
+    "CITATION.cff": "10be55e640445f355877e17abd3a5bad06d73034e8cca3ea7cd0321e87be0781",
+    "docs/INPUT_AVAILABILITY.md": "2c1d71b2811a6597e278972c07c036e58421118afddef9379c073c9cf6d35e21",
+    "docs/REPRODUCE.md": "7d4127b97049324dfb653a30f82060399292809474bd18757ad1b86ccc679ae6",
+    "experiments.json": "896ee7d2de8f199904790831549791902a62267d99203994f0f523bd1b0276bb",
+    "lecard_cost_benchmark_20261120/checkpoint_init.py": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+    "lecard_cost_benchmark_20261120/config.py": "8c2832822760a9b940be43ab23f72d56b3a9edfb97622be774d888d0d897d0d4",
+    "lecard_cost_benchmark_20261120/data.py": "e553b6e2cbc818962feea3023e38ab1300c61bff071db919133342615f3437e0",
+    "lecard_cost_benchmark_20261120/eval_fusion.py": "17f06e5ff54443d381616e2d7c0b48f733d0cebfd2f051a18081d4d7649b1738",
+    "lecard_cost_benchmark_20261120/lexical_preflight_package.json": "ac1939f3b8c4e4a9eef1b7ac409d1859f44aaf3f62dc0461ab9be78ba9d94bf9",
+    "lecard_cost_benchmark_20261120/losses.py": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+    "lecard_cost_benchmark_20261120/lse_model.py": "b95fa73943d732899ff33630e1d3b2c64fc4e8e7e2d852102ff74a888052b6ce",
+    "lecard_cost_benchmark_20261120/package.json": "135a82f4c5b2941a20fe83290f50fc206465071bef4f7b04477ee34c86a82cc6",
+    "lecard_cost_benchmark_20261120/recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "lecard_cost_benchmark_20261120/reference.json": "79c4c8d76b1573dc7c21bfca6e913ad64617a557c7b66a44fe3a5b1f788d4e26",
+    "lecard_cost_benchmark_20261120/run_lecard_cost_benchmark.py": "84e98cb71e9c548c41aa744a5d745707958d951f0869e68436df9f1b98ebf566",
+    "lecard_cost_benchmark_20261120/run_lecard_nested_cv.py": "506eeb914468ab743dfca5635747b0799ff904c48b34dfa7b6fdd6d804b340c2",
+    "lecard_cost_benchmark_20261120/run_lexical_preflight.py": "a0687156dfe57d531cbbb6caa23d00b1c2193d20a8299f541059c4c793326716",
+    "lecard_cost_benchmark_20261120/schema.py": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+    "lecard_cost_benchmark_20261120/train_lse.py": "2f6bcefbc6bfc32ea5a44e34a6c1519753f016886b489b19bee1e20d175b1a80",
+    "lecard_cost_benchmark_20261120/\u4f7f\u7528\u8bf4\u660e.md": "a15f51de8b038646ea4f7912cbf3b89b5b7d9480aa610630db9899171276c48e",
+    "lecard_cost_benchmark_20261120/\u8bcd\u6c47\u9884\u68c0\u8bf4\u660e.md": "57a83b5f3757293baafef65ff36f1ba4e0dbcedc5387a744354b5d4744e09def",
+    "lecard_cross_encoder_20261114/config.py": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+    "lecard_cross_encoder_20261114/eval_fusion.py": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+    "lecard_cross_encoder_20261114/LICENSE": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+    "lecard_cross_encoder_20261114/recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "lecard_cross_encoder_20261114/reference_manifest.json": "599de461761e9105a1f856fd9a4f0c1d2f77452629836b5e55389bece16fde31",
+    "lecard_cross_encoder_20261114/reference_summary.json": "8965d9aabfa22a9da9e76d46baaf22e08f81b60467acf6416a9c19a45757eeb5",
+    "lecard_cross_encoder_20261114/requirements.txt": "80f10ec36fa67d1d6fb300c31723a77ad745e934dd7215fc4e34b59bee562fd3",
+    "lecard_cross_encoder_20261114/run_cross_encoder_nested_cv.py": "af78c8566cc4aa3aa10e5a413f5fb0fa06e7c37bbcb25aeca66108a5737f83a6",
+    "lecard_cross_encoder_20261114/run_lecard_nested_cv.py": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+    "lecard_cross_encoder_20261114/train_cross_encoder.py": "4c5afc0b13ee050840a5817cc60ffe47e60a7daeb24f5f9530eb7525af0157a4",
+    "lecard_flat_concat_20261113/checkpoint_init.py": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+    "lecard_flat_concat_20261113/config.py": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+    "lecard_flat_concat_20261113/data.py": "7da0d24daf47eb9a67799a7f92e7715159838ae675a9d06bba875d714ac33874",
+    "lecard_flat_concat_20261113/eval_fusion.py": "de349e258468e21b5ef04eb4550cf37d36107ea99e326e5438a83efe6886a944",
+    "lecard_flat_concat_20261113/LICENSE": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+    "lecard_flat_concat_20261113/losses.py": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+    "lecard_flat_concat_20261113/lse_model.py": "76a8aad7ee7d77a2200cd9d696632faa1c94bb440e3e533ab82df58d32a90847",
+    "lecard_flat_concat_20261113/recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "lecard_flat_concat_20261113/requirements.txt": "80f10ec36fa67d1d6fb300c31723a77ad745e934dd7215fc4e34b59bee562fd3",
+    "lecard_flat_concat_20261113/run_lecard_nested_cv.py": "17c76c708abbd8b4dd78de21eda0438c2b6556a8f200194a006b951bcb11422e",
+    "lecard_flat_concat_20261113/schema.py": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+    "lecard_flat_concat_20261113/train_lse.py": "c94e2e413c1a36703622af2ccda8e8aaaba4ab84b3938ede1ff6ee2c2edfe521",
+    "lecard_flat_facts_20261114/checkpoint_init.py": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+    "lecard_flat_facts_20261114/config.py": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+    "lecard_flat_facts_20261114/data.py": "524144c8370187331e2a2e820710f2ee83636e72f79f135709cba13e779955bc",
+    "lecard_flat_facts_20261114/eval_fusion.py": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+    "lecard_flat_facts_20261114/LICENSE": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+    "lecard_flat_facts_20261114/losses.py": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+    "lecard_flat_facts_20261114/lse_model.py": "7e0a00aec23b9ddb412f2744075510c1bbe71afed60cfba6c75f6af0932f9c59",
+    "lecard_flat_facts_20261114/recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "lecard_flat_facts_20261114/requirements.txt": "80f10ec36fa67d1d6fb300c31723a77ad745e934dd7215fc4e34b59bee562fd3",
+    "lecard_flat_facts_20261114/run_lecard_nested_cv.py": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+    "lecard_flat_facts_20261114/schema.py": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+    "lecard_flat_facts_20261114/train_lse.py": "02da8002f33214ac7a48b3b8be66df9c016314b0ad4fa7f763b6cc571e52a1b6",
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/checkpoint_init.py": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/config.py": "8c2832822760a9b940be43ab23f72d56b3a9edfb97622be774d888d0d897d0d4",
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/data.py": "e553b6e2cbc818962feea3023e38ab1300c61bff071db919133342615f3437e0",
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/eval_fusion.py": "17f06e5ff54443d381616e2d7c0b48f733d0cebfd2f051a18081d4d7649b1738",
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/LICENSE": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/losses.py": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/lse_model.py": "b95fa73943d732899ff33630e1d3b2c64fc4e8e7e2d852102ff74a888052b6ce",
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/requirements.txt": "80f10ec36fa67d1d6fb300c31723a77ad745e934dd7215fc4e34b59bee562fd3",
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/run_lecard_nested_cv.py": "506eeb914468ab743dfca5635747b0799ff904c48b34dfa7b6fdd6d804b340c2",
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/schema.py": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/train_lse.py": "2f6bcefbc6bfc32ea5a44e34a6c1519753f016886b489b19bee1e20d175b1a80",
+    "lecard_no_interaction_20261113/checkpoint_init.py": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+    "lecard_no_interaction_20261113/config.py": "ba0a4bde33f908283479ca27f5c21a951a678833f9bf2bf9f9202a6c665801f7",
+    "lecard_no_interaction_20261113/data.py": "e553b6e2cbc818962feea3023e38ab1300c61bff071db919133342615f3437e0",
+    "lecard_no_interaction_20261113/eval_fusion.py": "8910ce5596a8936a3215705ae539e7bb7a9efd79544ecdb6205d5a374f0dbe70",
+    "lecard_no_interaction_20261113/LICENSE": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+    "lecard_no_interaction_20261113/losses.py": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+    "lecard_no_interaction_20261113/lse_model.py": "c21545947d2d34acd1d729107db8b475bb2c2c7e107a40986db600665976e7b9",
+    "lecard_no_interaction_20261113/recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "lecard_no_interaction_20261113/requirements.txt": "80f10ec36fa67d1d6fb300c31723a77ad745e934dd7215fc4e34b59bee562fd3",
+    "lecard_no_interaction_20261113/run_lecard_nested_cv.py": "c32b64e3d462efb77c1102b0785194db226245dfac5e3a47f5c7d527df10f19d",
+    "lecard_no_interaction_20261113/schema.py": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+    "lecard_no_interaction_20261113/train_lse.py": "374d75f6787c6e955f2ebc6533b9839f2f38d2d1b858851b66f778254eb96e7a",
+    "lecard_sailer_20261114/config.py": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+    "lecard_sailer_20261114/eval_fusion.py": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+    "lecard_sailer_20261114/eval_sailer_locked_cv.py": "be8ab82bbad98931cdbecb2d49ac01c22d0a1f2aba6a87e99efaf4faf2e4c630",
+    "lecard_sailer_20261114/LICENSE": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+    "lecard_sailer_20261114/recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "lecard_sailer_20261114/reference_manifest.json": "599de461761e9105a1f856fd9a4f0c1d2f77452629836b5e55389bece16fde31",
+    "lecard_sailer_20261114/reference_summary.json": "8965d9aabfa22a9da9e76d46baaf22e08f81b60467acf6416a9c19a45757eeb5",
+    "lecard_sailer_20261114/requirements.txt": "2735f4cb77c1cd2c8d4cfa1e8d0804cce714103e0ef06de7fc68e3858977b670",
+    "lecard_sailer_20261114/run_cross_encoder_nested_cv.py": "af78c8566cc4aa3aa10e5a413f5fb0fa06e7c37bbcb25aeca66108a5737f83a6",
+    "lecard_sailer_20261114/run_lecard_nested_cv.py": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+    "lecard_sailer_20261114/sailer_checkpoint.py": "1c256803e9083cc06884ec8a2eaa9ca4ddbaede08e49c9fc7affd93faea9b248",
+    "lecard_sailer_20261114/\u4f7f\u7528\u8bf4\u660e.md": "8f0aaec0a2e939d9884b44dbc5afc7a0730b8665530b5d25f6431b3036d22f7a",
+    "lecard_seed_repeats_20261119/checkpoint_init.py": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+    "lecard_seed_repeats_20261119/config.py": "8c2832822760a9b940be43ab23f72d56b3a9edfb97622be774d888d0d897d0d4",
+    "lecard_seed_repeats_20261119/data.py": "e553b6e2cbc818962feea3023e38ab1300c61bff071db919133342615f3437e0",
+    "lecard_seed_repeats_20261119/eval_fusion.py": "17f06e5ff54443d381616e2d7c0b48f733d0cebfd2f051a18081d4d7649b1738",
+    "lecard_seed_repeats_20261119/LICENSE": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+    "lecard_seed_repeats_20261119/losses.py": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+    "lecard_seed_repeats_20261119/lse_model.py": "b95fa73943d732899ff33630e1d3b2c64fc4e8e7e2d852102ff74a888052b6ce",
+    "lecard_seed_repeats_20261119/recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "lecard_seed_repeats_20261119/reference_lexical_scores.json": "56c8e22cedb7ca39094c90b4a85471b558064e7432badb2b2fc3644695b9b385",
+    "lecard_seed_repeats_20261119/reference_split.json": "86a86ad574f5c2caadffc9b9d183df0d62764fc0ff9131b29d9da5293a1853c8",
+    "lecard_seed_repeats_20261119/requirements.txt": "80f10ec36fa67d1d6fb300c31723a77ad745e934dd7215fc4e34b59bee562fd3",
+    "lecard_seed_repeats_20261119/run_lecard_nested_cv.py": "506eeb914468ab743dfca5635747b0799ff904c48b34dfa7b6fdd6d804b340c2",
+    "lecard_seed_repeats_20261119/run_lecard_seed_repeat.py": "fd1ef7dce32c45d30c401d388c3e69317d0c0886553e5a0239b2d04ce33c7cdf",
+    "lecard_seed_repeats_20261119/schema.py": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+    "lecard_seed_repeats_20261119/tests/test_seed_repeat.py": "2ff4044cb2473d44e4ca01493c69f0d94b1e707227254423c0e4f6ea5d6fa75a",
+    "lecard_seed_repeats_20261119/train_lse.py": "2f6bcefbc6bfc32ea5a44e34a6c1519753f016886b489b19bee1e20d175b1a80",
+    "lecard_seed_repeats_20261119/\u4f7f\u7528\u8bf4\u660e.md": "5e46c543027765baf73cf141b9089cb137d16ecd0320d8e0f637670b36c56a85",
+    "lecardv2_cost_benchmark_20261122/eval_fusion.py": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+    "lecardv2_cost_benchmark_20261122/package.json": "08955fe7860015aaa9154c18760a9672071c3d348ee5667e9b9eb27909356dbb",
+    "lecardv2_cost_benchmark_20261122/recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "lecardv2_cost_benchmark_20261122/reference.json": "1a052abda37575a6dd6233c71e34854a01d68d154ed6c84e7e50938febd89b79",
+    "lecardv2_cost_benchmark_20261122/run_lecardv2_cost_benchmark.py": "45fd76b4583397fc983348780d5a43daa3387fdb2853868aadd65758e87bae9c",
+    "lecardv2_cost_benchmark_20261122/\u4f7f\u7528\u8bf4\u660e.md": "d9fa696e9163e14fce46db2259edc4732debfeaa4e4593e21b24fd3ba244ac69",
+    "lecardv2_cross_encoder_20261118/config.py": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+    "lecardv2_cross_encoder_20261118/eval_fusion.py": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+    "lecardv2_cross_encoder_20261118/experiment_plan.json": "e86369e1a39aa05197537fb3393d7a2d818968994c34218263bb7e3b9e447547",
+    "lecardv2_cross_encoder_20261118/LICENSE": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+    "lecardv2_cross_encoder_20261118/recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "lecardv2_cross_encoder_20261118/reference_effective_split.json": "1743b99de4820a50a29aa5e1b4680dc63d87a1aaf8235ac662d56ff12406b016",
+    "lecardv2_cross_encoder_20261118/reference_manifest.json": "ba193b7f0f2296a9711af94eebfa85245cfa6d30273d448e9cadd699e8822463",
+    "lecardv2_cross_encoder_20261118/reference_split.json": "c311129731ce8f02e45205ab2a79f25d3006016012ad865d88efc66063243192",
+    "lecardv2_cross_encoder_20261118/requirements.txt": "094fcd275b649e3b6e17672734246a4b72b417f4103d6afc37fef30d23d69b04",
+    "lecardv2_cross_encoder_20261118/run_cross_encoder_lecardv2.py": "bc5ec9e9be182109ccd9ce1fc379ac5f630ce2a9f0126a69a2197d52e1e59fc8",
+    "lecardv2_cross_encoder_20261118/run_cross_encoder_nested_cv.py": "af78c8566cc4aa3aa10e5a413f5fb0fa06e7c37bbcb25aeca66108a5737f83a6",
+    "lecardv2_cross_encoder_20261118/run_lecard_nested_cv.py": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+    "lecardv2_cross_encoder_20261118/tests/test_cross_encoder_lecardv2.py": "d52dadea85186ca77b264c59b06c9e41ce5226e5a69353b48c96f822df4e6625",
+    "lecardv2_cross_encoder_20261118/train_cross_encoder.py": "4c5afc0b13ee050840a5817cc60ffe47e60a7daeb24f5f9530eb7525af0157a4",
+    "lecardv2_cross_encoder_20261118/\u4f7f\u7528\u8bf4\u660e.md": "4179d52bf6ee60870250285a1320e30779c56254e64fa04d3844a04d41f069f3",
+    "lecardv2_disjoint_validation_20261115/checkpoint_init.py": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+    "lecardv2_disjoint_validation_20261115/config.py": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+    "lecardv2_disjoint_validation_20261115/data.py": "524144c8370187331e2a2e820710f2ee83636e72f79f135709cba13e779955bc",
+    "lecardv2_disjoint_validation_20261115/eval_fusion.py": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+    "lecardv2_disjoint_validation_20261115/losses.py": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+    "lecardv2_disjoint_validation_20261115/lse_model.py": "7e0a00aec23b9ddb412f2744075510c1bbe71afed60cfba6c75f6af0932f9c59",
+    "lecardv2_disjoint_validation_20261115/recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "lecardv2_disjoint_validation_20261115/reference_split.json": "c311129731ce8f02e45205ab2a79f25d3006016012ad865d88efc66063243192",
+    "lecardv2_disjoint_validation_20261115/run_lecard_nested_cv.py": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+    "lecardv2_disjoint_validation_20261115/run_lecardv2_disjoint_validation.py": "6e832da00edd339f4b50942436445090eb74194419219a3654f29c082a96eb08",
+    "lecardv2_disjoint_validation_20261115/schema.py": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+    "lecardv2_disjoint_validation_20261115/tests/test_disjoint_validation.py": "1afe93e72c4f3f9a8239d8d90dce95504c07661d55da5dcf91359bb1868645fc",
+    "lecardv2_disjoint_validation_20261115/tests/test_fold_training_contract.py": "661e5d491b2e485f6b445a26a2ee18c90b718014dae70b685f93883143cf9af0",
+    "lecardv2_disjoint_validation_20261115/train_lse.py": "02da8002f33214ac7a48b3b8be66df9c016314b0ad4fa7f763b6cc571e52a1b6",
+    "lecardv2_sailer_20261118/config.py": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+    "lecardv2_sailer_20261118/eval_fusion.py": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+    "lecardv2_sailer_20261118/LICENSE": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+    "lecardv2_sailer_20261118/recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "lecardv2_sailer_20261118/reference_manifest.json": "ba193b7f0f2296a9711af94eebfa85245cfa6d30273d448e9cadd699e8822463",
+    "lecardv2_sailer_20261118/reference_split.json": "c311129731ce8f02e45205ab2a79f25d3006016012ad865d88efc66063243192",
+    "lecardv2_sailer_20261118/requirements.txt": "2735f4cb77c1cd2c8d4cfa1e8d0804cce714103e0ef06de7fc68e3858977b670",
+    "lecardv2_sailer_20261118/run_lecard_nested_cv.py": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+    "lecardv2_sailer_20261118/run_sailer_lecardv2.py": "469a933a1f8ec18806ac0e50d2d0be36d8ddf4bf3efd59564cf3729e8f12c5f7",
+    "lecardv2_sailer_20261118/sailer_checkpoint.py": "1c256803e9083cc06884ec8a2eaa9ca4ddbaede08e49c9fc7affd93faea9b248",
+    "lecardv2_sailer_20261118/tests/test_sailer_lecardv2.py": "81a16d77fcd58adc97f65279589909e88494520b9089738381a20d5e4d9ce592",
+    "lecardv2_sailer_20261118/\u4f7f\u7528\u8bf4\u660e.md": "d541a15b4691bca111f5a4193e3d6bb2d7ea2790827e0b9c7961a267600db58c",
+    "LICENSE": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+    "README.md": "94ddc6b91a3f9e27192e8392a68a448c68f2cb40586d4063ebdd2a1afe0827b8",
+    "references/lecardv2_expert_router_score_cache.json": "61f8f5659d65cfddebc5fbf8fc62cbdbd732520a0d920919c95b2cce5495397a",
+    "requirements-analysis.txt": "e77e7045d01a9431264f9262c6b199d8e7988c139276a5266a3cf689588ad66e",
+    "requirements-runtime.txt": "70e83b7aa9ce8de06d5e79caf369360a561109d41e8dfa1ef65e440071fb025b",
+    "results/figure3_query_source.csv": "0b36090bfa797bd813d260797516a297ee2030d7f3da471ab971d2fffc0cd460",
+    "results/numerical_reference.json": "ae3098a0a4764eb458845d58c1018e3a59287d16bc2c5c3e8f926e607de1c453",
+    "results/paper_tables.json": "c1b948d521ee3097d92d25db76973593d9511b9a0f82bc62ba7b6aa0813ea968",
+    "results/query_metrics.csv": "0586c791710016beb4442683a9e58acf77c7183d999d0b90fe1d371846bfa621",
+    "results/timing_measurements.json": "dd26075c42bf4e47a80f45f3850823b132dbf5e4e5fb2846080a7283f9fa4aac",
+    "run_experiment.py": "eab8f4ee29c56f51fee819bde9e99e7e365763bced6ef27024c362e8ffbabb12",
+    "tests/test_release.py": "5110376c6e77382d77e0333a1fe29ad9d1051b7c3ca8e18de9305e0e3968bb3a",
+    "tools/prepare_lecard.py": "f1144d5c53468ef1c4d31fb66c9e9e594d280f5ad1f75001ba8c1ea183043020",
+    "tools/prepare_lecardv2.py": "6086d6b1065329b853db5dde19d3694a8c431de8bc21693e0df2d3eee0708f4f",
+    "verify_release.py": "459ead4870ac88bab2a2189b94af3e5330261d387367fd3551eeaa06b3d2d800",
+    "\u516c\u5f00\u4ee3\u7801/checkpoint_init.py": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+    "\u516c\u5f00\u4ee3\u7801/config.py": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+    "\u516c\u5f00\u4ee3\u7801/data.py": "524144c8370187331e2a2e820710f2ee83636e72f79f135709cba13e779955bc",
+    "\u516c\u5f00\u4ee3\u7801/eval_fusion.py": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+    "\u516c\u5f00\u4ee3\u7801/eval_lecard.py": "44bdfa3fe7700c2b63f881188e052cecc038eaf9c9283e73c3be6d02afa61f90",
+    "\u516c\u5f00\u4ee3\u7801/eval_sailer_locked_cv.py": "be8ab82bbad98931cdbecb2d49ac01c22d0a1f2aba6a87e99efaf4faf2e4c630",
+    "\u516c\u5f00\u4ee3\u7801/losses.py": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+    "\u516c\u5f00\u4ee3\u7801/lse_model.py": "7e0a00aec23b9ddb412f2744075510c1bbe71afed60cfba6c75f6af0932f9c59",
+    "\u516c\u5f00\u4ee3\u7801/prepare_lecard.py": "f1144d5c53468ef1c4d31fb66c9e9e594d280f5ad1f75001ba8c1ea183043020",
+    "\u516c\u5f00\u4ee3\u7801/prepare_lecardv2.py": "6086d6b1065329b853db5dde19d3694a8c431de8bc21693e0df2d3eee0708f4f",
+    "\u516c\u5f00\u4ee3\u7801/recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "\u516c\u5f00\u4ee3\u7801/run_cross_encoder_nested_cv.py": "af78c8566cc4aa3aa10e5a413f5fb0fa06e7c37bbcb25aeca66108a5737f83a6",
+    "\u516c\u5f00\u4ee3\u7801/run_lecard_nested_cv.py": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+    "\u516c\u5f00\u4ee3\u7801/sailer_checkpoint.py": "1c256803e9083cc06884ec8a2eaa9ca4ddbaede08e49c9fc7affd93faea9b248",
+    "\u516c\u5f00\u4ee3\u7801/schema.py": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+    "\u516c\u5f00\u4ee3\u7801/summarize_ablation.py": "7c450c3dae41741ac4272aeb87020760d44f99e00dc79fe735feedd740920618",
+    "\u516c\u5f00\u4ee3\u7801/summarize_label_group.py": "d98661dd4e3aee5e52c263da08269c5c624a6fbe75f491993c88b0434d336916",
+    "\u516c\u5f00\u4ee3\u7801/summarize_main_results.py": "df334a4183936ecdbd979dacade566f0d7abca5d6942c1212f871e524e707aa9",
+    "\u516c\u5f00\u4ee3\u7801/tests/test_cached_recalibration.py": "793753e83962098470db9dc39fa8746f34dafbc19ac4c250c2c7062cbb13c477",
+    "\u516c\u5f00\u4ee3\u7801/tests/test_cross_encoder_nested_cv.py": "449b9551bdd59c5a6429b3f4aacc98d84b5c091e43065bb08fb8d4b2029042b3",
+    "\u516c\u5f00\u4ee3\u7801/tests/test_cross_encoder_training.py": "62f190807fc6a5cbab344f531588043ab82412d1bdd42ed983112659f33644a0",
+    "\u516c\u5f00\u4ee3\u7801/tests/test_eval_fusion_figure3_export.py": "e17c02690ffc2165d4e296bcf33d8d3b6c5d96edd281bc2e4320433bf209e631",
+    "\u516c\u5f00\u4ee3\u7801/tests/test_eval_score_ties.py": "1baba8f616b5e49f85416b7fd34d2f3fc6dee7e99150f900f92e967180712dab",
+    "\u516c\u5f00\u4ee3\u7801/tests/test_flat_concat.py": "4aa0ea1837422fbad27ec83be29b2600af4a7ae6fd495bee7ec884c3ad4a87cb",
+    "\u516c\u5f00\u4ee3\u7801/tests/test_fold_training_contract.py": "661e5d491b2e485f6b445a26a2ee18c90b718014dae70b685f93883143cf9af0",
+    "\u516c\u5f00\u4ee3\u7801/tests/test_nested_cv.py": "e138555fcbfc4c64e6b69f9567e95c8940f804d3dac56c1f109861464d1c124e",
+    "\u516c\u5f00\u4ee3\u7801/tests/test_node_interaction.py": "0b7db7282b4c6ad85f7674d154f0520179377501ee10839bdc17784b4e6de2c9",
+    "\u516c\u5f00\u4ee3\u7801/tests/test_prepare_lecard.py": "5155d1feeb37bbab9783a1c98cedf8148ec67763b8304d5dc7cc40bf0232f9dd",
+    "\u516c\u5f00\u4ee3\u7801/tests/test_release_hygiene.py": "ec3b95941aaff9baf8236e6b0e840af36af8c42c9462a00414219c6cbe10f184",
+    "\u516c\u5f00\u4ee3\u7801/tests/test_sailer_locked_cv.py": "10188db8f40fd5a61f2f1d30601915b909a17b53521331ac1a5626f9a37a8198",
+    "\u516c\u5f00\u4ee3\u7801/train_cross_encoder.py": "4c5afc0b13ee050840a5817cc60ffe47e60a7daeb24f5f9530eb7525af0157a4",
+    "\u516c\u5f00\u4ee3\u7801/train_lse.py": "02da8002f33214ac7a48b3b8be66df9c016314b0ad4fa7f763b6cc571e52a1b6",
+    "\u5206\u6790\u811a\u672c/analyze_ablation_statistics.py": "0ff559e6994ab6b932627fb4e79c45aaa3a7e89e53fae785c81c227f793e368b",
+    "\u5206\u6790\u811a\u672c/analyze_cross_encoder_statistics.py": "ac24285f79ad8b7e6f1f500e319ade92b92722b96d9f9749ecd51540bc87ec2d",
+    "\u5206\u6790\u811a\u672c/analyze_lecard_cost_benchmark.py": "c8715e8b1350d0e51036df820a3d08b7a82ef10cc3417bade881f0603f98421f",
+    "\u5206\u6790\u811a\u672c/analyze_lecard_main_comparison.py": "c639322bdb52f263de87480e9654b6560a51c920f8df0157fff70e0e2175ae29",
+    "\u5206\u6790\u811a\u672c/analyze_lecardv2_charge_groups.py": "748fb2cca12eaaa27499af152c92bdf4155d5abeac6f936807c05dff3d89e022",
+    "\u5206\u6790\u811a\u672c/analyze_lecardv2_cross_encoder_statistics.py": "cddba32ece77428b6739abb257fa087ebca7e65f9950b812852e0a2d3d793736",
+    "\u5206\u6790\u811a\u672c/analyze_lecardv2_disjoint_statistics.py": "345ab648adf26c8ca0bbe66414cf07148dd4eebef853030a02dc133f98984b4c",
+    "\u5206\u6790\u811a\u672c/analyze_lecardv2_equal_weight.py": "68a40bba7faffda3154cda4f3f30ca0dddc0e65598556fd40dd6c6a1b20ceb5d",
+    "\u5206\u6790\u811a\u672c/analyze_lecardv2_rrf.py": "717cca85c25a129f279e14d484106a64cb8fd6ee30646aed6b7ff836a8beea64",
+    "\u5206\u6790\u811a\u672c/analyze_lecardv2_sailer_statistics.py": "82d6abb0dd676e9b130345cad0f22011da41f84c16b1535affdd7e376f5333bc",
+    "\u5206\u6790\u811a\u672c/analyze_lexical_equal_weight.py": "686c68af8c33c1a1bec1e0eec3e37eeada9a76a5ad96367fe14e52f75d8be6d8",
+    "\u5206\u6790\u811a\u672c/analyze_sailer_equal_weight.py": "c9bf9539ecaa2766884c3eba51983ff13449451889eccbbf1cf117c395ebbe82",
+    "\u5206\u6790\u811a\u672c/analyze_sailer_fusion_statistics.py": "8398837e95c6ec69d0def4e16f24454ab589e609d2ade95451c0e80b019aec8c",
+    "\u5206\u6790\u811a\u672c/analyze_sailer_statistics.py": "65d4fa608b1d2217d093f5b520ba94d2a805e2874e419797752dc00da0667d11",
+    "\u5206\u6790\u811a\u672c/audit_lecard_seed_repeat.py": "17792de9cf02040655a7e556a9044f167ef6b6aea78be48343f07265cc2974a2",
+    "\u5206\u6790\u811a\u672c/audit_lecardv2_cross_encoder.py": "026f98a08a7b9461b1a25d8204a4e070c12d5ef2d9d710c0461a49e155c3cb63",
+    "\u5206\u6790\u811a\u672c/audit_lecardv2_disjoint_validation.py": "9d7fe371d02a9ec251d681cda0be147ac162c9af73dfffb2c22f5417ef8aa3c3",
+    "\u5206\u6790\u811a\u672c/audit_lecardv2_sailer.py": "2ac7198f4ea2ec206946268d1019fad0efb37e58ece0332d314b17cb5f0191c4",
+    "\u5206\u6790\u811a\u672c/audit_lecardv2_seed_repeat.py": "6ff51ebafe62e564fda38e15e50ebf8cf8fe0a00150d0547b51180c7da50d0b2",
+    "\u5206\u6790\u811a\u672c/audit_node_interaction_summary.py": "875cb5c51292278a16a59d02ded2d0d23f5ba1915b2cc5544f9e9f66c88b3255",
+    "\u5206\u6790\u811a\u672c/audit_sailer_results.py": "8506b234cbf27b1f124309c08ea0669de5e2c2741e98654a334bd5b6542e719e",
+    "\u5206\u6790\u811a\u672c/consolidate_experiment_tables.py": "21b74d966bbb50da69d9586e9fa95404240f0f240935eb32fad244e04b295eac",
+    "\u5206\u6790\u811a\u672c/diagnose_calibration_size.py": "edbe21b09e0dd034d8c246fdfb23eb7e319d1e987ecad3f90e297e693a3720b6",
+    "\u5206\u6790\u811a\u672c/diagnose_lecardv2_calibration_size.py": "a485886e99d4bab90834ef0dd9a840be1e13198b5453ff712c6256099989b142",
+    "\u5206\u6790\u811a\u672c/diagnose_lecardv2_disjoint_calibration_size.py": "3b14ddb33d401909e33d4f50d0169b4883c1011c38a67af1151ceddca3488f20",
+    "\u5206\u6790\u811a\u672c/eval_lecardv2_sailer_fusion.py": "c25c51950730b9fb4a3bfa259caec37bc6e32d4cf028b6eea3868da8a37e1d29",
+    "\u5206\u6790\u811a\u672c/eval_sailer_evidence_fusion.py": "522089254afebe79caf6c3d5622722c6b5ca4dde5019a7ad7f640427cf700cde",
+    "\u5206\u6790\u811a\u672c/prepare_lecardv2_seed_repeats.py": "aa4607d75f612b8eae6747726c9d0751184cd0f7068c533a8c272e5330794a3a",
+    "\u5206\u6790\u811a\u672c/summarize_lecard_seed_repeats.py": "520624cac353546e63490b9570a3733f52f709595ff1c5febeafd463fc85b10b",
+    "\u5206\u6790\u811a\u672c/summarize_lecardv2_seed_repeats.py": "204df0a720fede661fef0d2936618f1fa6653e92845222c9b909ee682a2a3ea8"
+  },
+  "provenance": {
+    "lecard_cost_benchmark_20261120/checkpoint_init.py": {
+      "source": "lecard_cost_benchmark_20261120/checkpoint_init.py",
+      "sha256": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/config.py": {
+      "source": "lecard_cost_benchmark_20261120/config.py",
+      "sha256": "8c2832822760a9b940be43ab23f72d56b3a9edfb97622be774d888d0d897d0d4",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/data.py": {
+      "source": "lecard_cost_benchmark_20261120/data.py",
+      "sha256": "e553b6e2cbc818962feea3023e38ab1300c61bff071db919133342615f3437e0",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/eval_fusion.py": {
+      "source": "lecard_cost_benchmark_20261120/eval_fusion.py",
+      "sha256": "17f06e5ff54443d381616e2d7c0b48f733d0cebfd2f051a18081d4d7649b1738",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/lexical_preflight_package.json": {
+      "source": "lecard_cost_benchmark_20261120/lexical_preflight_package.json",
+      "sha256": "ac1939f3b8c4e4a9eef1b7ac409d1859f44aaf3f62dc0461ab9be78ba9d94bf9",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/losses.py": {
+      "source": "lecard_cost_benchmark_20261120/losses.py",
+      "sha256": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/lse_model.py": {
+      "source": "lecard_cost_benchmark_20261120/lse_model.py",
+      "sha256": "b95fa73943d732899ff33630e1d3b2c64fc4e8e7e2d852102ff74a888052b6ce",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/package.json": {
+      "source": "lecard_cost_benchmark_20261120/package.json",
+      "sha256": "135a82f4c5b2941a20fe83290f50fc206465071bef4f7b04477ee34c86a82cc6",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/recalibrate_cached_fusion.py": {
+      "source": "lecard_cost_benchmark_20261120/recalibrate_cached_fusion.py",
+      "sha256": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/reference.json": {
+      "source": "lecard_cost_benchmark_20261120/reference.json",
+      "sha256": "79c4c8d76b1573dc7c21bfca6e913ad64617a557c7b66a44fe3a5b1f788d4e26",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/run_lecard_cost_benchmark.py": {
+      "source": "lecard_cost_benchmark_20261120/run_lecard_cost_benchmark.py",
+      "sha256": "84e98cb71e9c548c41aa744a5d745707958d951f0869e68436df9f1b98ebf566",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/run_lecard_nested_cv.py": {
+      "source": "lecard_cost_benchmark_20261120/run_lecard_nested_cv.py",
+      "sha256": "506eeb914468ab743dfca5635747b0799ff904c48b34dfa7b6fdd6d804b340c2",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/run_lexical_preflight.py": {
+      "source": "lecard_cost_benchmark_20261120/run_lexical_preflight.py",
+      "sha256": "a0687156dfe57d531cbbb6caa23d00b1c2193d20a8299f541059c4c793326716",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/schema.py": {
+      "source": "lecard_cost_benchmark_20261120/schema.py",
+      "sha256": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/train_lse.py": {
+      "source": "lecard_cost_benchmark_20261120/train_lse.py",
+      "sha256": "2f6bcefbc6bfc32ea5a44e34a6c1519753f016886b489b19bee1e20d175b1a80",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/\u4f7f\u7528\u8bf4\u660e.md": {
+      "source": "lecard_cost_benchmark_20261120/\u4f7f\u7528\u8bf4\u660e.md",
+      "sha256": "a15f51de8b038646ea4f7912cbf3b89b5b7d9480aa610630db9899171276c48e",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cost_benchmark_20261120/\u8bcd\u6c47\u9884\u68c0\u8bf4\u660e.md": {
+      "source": "lecard_cost_benchmark_20261120/\u8bcd\u6c47\u9884\u68c0\u8bf4\u660e.md",
+      "sha256": "57a83b5f3757293baafef65ff36f1ba4e0dbcedc5387a744354b5d4744e09def",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cross_encoder_20261114/config.py": {
+      "source": "lecard_cross_encoder_20261114/config.py",
+      "sha256": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cross_encoder_20261114/eval_fusion.py": {
+      "source": "lecard_cross_encoder_20261114/eval_fusion.py",
+      "sha256": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cross_encoder_20261114/LICENSE": {
+      "source": "lecard_cross_encoder_20261114/LICENSE",
+      "sha256": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cross_encoder_20261114/recalibrate_cached_fusion.py": {
+      "source": "lecard_cross_encoder_20261114/recalibrate_cached_fusion.py",
+      "sha256": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cross_encoder_20261114/reference_manifest.json": {
+      "source": "lecard_cross_encoder_20261114/reference_manifest.json",
+      "sha256": "599de461761e9105a1f856fd9a4f0c1d2f77452629836b5e55389bece16fde31",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cross_encoder_20261114/reference_summary.json": {
+      "source": "lecard_cross_encoder_20261114/reference_summary.json",
+      "sha256": "8965d9aabfa22a9da9e76d46baaf22e08f81b60467acf6416a9c19a45757eeb5",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cross_encoder_20261114/requirements.txt": {
+      "source": "lecard_cross_encoder_20261114/requirements.txt",
+      "sha256": "80f10ec36fa67d1d6fb300c31723a77ad745e934dd7215fc4e34b59bee562fd3",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cross_encoder_20261114/run_cross_encoder_nested_cv.py": {
+      "source": "lecard_cross_encoder_20261114/run_cross_encoder_nested_cv.py",
+      "sha256": "af78c8566cc4aa3aa10e5a413f5fb0fa06e7c37bbcb25aeca66108a5737f83a6",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cross_encoder_20261114/run_lecard_nested_cv.py": {
+      "source": "lecard_cross_encoder_20261114/run_lecard_nested_cv.py",
+      "sha256": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+      "transformation": "byte-preserved"
+    },
+    "lecard_cross_encoder_20261114/train_cross_encoder.py": {
+      "source": "lecard_cross_encoder_20261114/train_cross_encoder.py",
+      "sha256": "4c5afc0b13ee050840a5817cc60ffe47e60a7daeb24f5f9530eb7525af0157a4",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_concat_20261113/checkpoint_init.py": {
+      "source": "lecard_flat_concat_20261113/checkpoint_init.py",
+      "sha256": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_concat_20261113/config.py": {
+      "source": "lecard_flat_concat_20261113/config.py",
+      "sha256": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_concat_20261113/data.py": {
+      "source": "lecard_flat_concat_20261113/data.py",
+      "sha256": "7da0d24daf47eb9a67799a7f92e7715159838ae675a9d06bba875d714ac33874",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_concat_20261113/eval_fusion.py": {
+      "source": "lecard_flat_concat_20261113/eval_fusion.py",
+      "sha256": "de349e258468e21b5ef04eb4550cf37d36107ea99e326e5438a83efe6886a944",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_concat_20261113/LICENSE": {
+      "source": "lecard_flat_concat_20261113/LICENSE",
+      "sha256": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_concat_20261113/losses.py": {
+      "source": "lecard_flat_concat_20261113/losses.py",
+      "sha256": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_concat_20261113/lse_model.py": {
+      "source": "lecard_flat_concat_20261113/lse_model.py",
+      "sha256": "76a8aad7ee7d77a2200cd9d696632faa1c94bb440e3e533ab82df58d32a90847",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_concat_20261113/recalibrate_cached_fusion.py": {
+      "source": "lecard_flat_concat_20261113/recalibrate_cached_fusion.py",
+      "sha256": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_concat_20261113/requirements.txt": {
+      "source": "lecard_flat_concat_20261113/requirements.txt",
+      "sha256": "80f10ec36fa67d1d6fb300c31723a77ad745e934dd7215fc4e34b59bee562fd3",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_concat_20261113/run_lecard_nested_cv.py": {
+      "source": "lecard_flat_concat_20261113/run_lecard_nested_cv.py",
+      "sha256": "17c76c708abbd8b4dd78de21eda0438c2b6556a8f200194a006b951bcb11422e",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_concat_20261113/schema.py": {
+      "source": "lecard_flat_concat_20261113/schema.py",
+      "sha256": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_concat_20261113/train_lse.py": {
+      "source": "lecard_flat_concat_20261113/train_lse.py",
+      "sha256": "c94e2e413c1a36703622af2ccda8e8aaaba4ab84b3938ede1ff6ee2c2edfe521",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_facts_20261114/checkpoint_init.py": {
+      "source": "lecard_flat_facts_20261114/checkpoint_init.py",
+      "sha256": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_facts_20261114/config.py": {
+      "source": "lecard_flat_facts_20261114/config.py",
+      "sha256": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_facts_20261114/data.py": {
+      "source": "lecard_flat_facts_20261114/data.py",
+      "sha256": "524144c8370187331e2a2e820710f2ee83636e72f79f135709cba13e779955bc",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_facts_20261114/eval_fusion.py": {
+      "source": "lecard_flat_facts_20261114/eval_fusion.py",
+      "sha256": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_facts_20261114/LICENSE": {
+      "source": "lecard_flat_facts_20261114/LICENSE",
+      "sha256": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_facts_20261114/losses.py": {
+      "source": "lecard_flat_facts_20261114/losses.py",
+      "sha256": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_facts_20261114/lse_model.py": {
+      "source": "lecard_flat_facts_20261114/lse_model.py",
+      "sha256": "7e0a00aec23b9ddb412f2744075510c1bbe71afed60cfba6c75f6af0932f9c59",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_facts_20261114/recalibrate_cached_fusion.py": {
+      "source": "lecard_flat_facts_20261114/recalibrate_cached_fusion.py",
+      "sha256": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_facts_20261114/requirements.txt": {
+      "source": "lecard_flat_facts_20261114/requirements.txt",
+      "sha256": "80f10ec36fa67d1d6fb300c31723a77ad745e934dd7215fc4e34b59bee562fd3",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_facts_20261114/run_lecard_nested_cv.py": {
+      "source": "lecard_flat_facts_20261114/run_lecard_nested_cv.py",
+      "sha256": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_facts_20261114/schema.py": {
+      "source": "lecard_flat_facts_20261114/schema.py",
+      "sha256": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+      "transformation": "byte-preserved"
+    },
+    "lecard_flat_facts_20261114/train_lse.py": {
+      "source": "lecard_flat_facts_20261114/train_lse.py",
+      "sha256": "02da8002f33214ac7a48b3b8be66df9c016314b0ad4fa7f763b6cc571e52a1b6",
+      "transformation": "byte-preserved"
+    },
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/checkpoint_init.py": {
+      "source": "lecard_nested_cv_runtime_20261111/lecard_nested_cv/checkpoint_init.py",
+      "sha256": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+      "transformation": "byte-preserved"
+    },
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/config.py": {
+      "source": "lecard_nested_cv_runtime_20261111/lecard_nested_cv/config.py",
+      "sha256": "8c2832822760a9b940be43ab23f72d56b3a9edfb97622be774d888d0d897d0d4",
+      "transformation": "byte-preserved"
+    },
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/data.py": {
+      "source": "lecard_nested_cv_runtime_20261111/lecard_nested_cv/data.py",
+      "sha256": "e553b6e2cbc818962feea3023e38ab1300c61bff071db919133342615f3437e0",
+      "transformation": "byte-preserved"
+    },
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/eval_fusion.py": {
+      "source": "lecard_nested_cv_runtime_20261111/lecard_nested_cv/eval_fusion.py",
+      "sha256": "17f06e5ff54443d381616e2d7c0b48f733d0cebfd2f051a18081d4d7649b1738",
+      "transformation": "byte-preserved"
+    },
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/LICENSE": {
+      "source": "lecard_nested_cv_runtime_20261111/lecard_nested_cv/LICENSE",
+      "sha256": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+      "transformation": "byte-preserved"
+    },
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/losses.py": {
+      "source": "lecard_nested_cv_runtime_20261111/lecard_nested_cv/losses.py",
+      "sha256": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+      "transformation": "byte-preserved"
+    },
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/lse_model.py": {
+      "source": "lecard_nested_cv_runtime_20261111/lecard_nested_cv/lse_model.py",
+      "sha256": "b95fa73943d732899ff33630e1d3b2c64fc4e8e7e2d852102ff74a888052b6ce",
+      "transformation": "byte-preserved"
+    },
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/recalibrate_cached_fusion.py": {
+      "source": "lecard_nested_cv_runtime_20261111/lecard_nested_cv/recalibrate_cached_fusion.py",
+      "sha256": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+      "transformation": "byte-preserved"
+    },
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/requirements.txt": {
+      "source": "lecard_nested_cv_runtime_20261111/lecard_nested_cv/requirements.txt",
+      "sha256": "80f10ec36fa67d1d6fb300c31723a77ad745e934dd7215fc4e34b59bee562fd3",
+      "transformation": "byte-preserved"
+    },
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/run_lecard_nested_cv.py": {
+      "source": "lecard_nested_cv_runtime_20261111/lecard_nested_cv/run_lecard_nested_cv.py",
+      "sha256": "506eeb914468ab743dfca5635747b0799ff904c48b34dfa7b6fdd6d804b340c2",
+      "transformation": "byte-preserved"
+    },
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/schema.py": {
+      "source": "lecard_nested_cv_runtime_20261111/lecard_nested_cv/schema.py",
+      "sha256": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+      "transformation": "byte-preserved"
+    },
+    "lecard_nested_cv_runtime_20261111/lecard_nested_cv/train_lse.py": {
+      "source": "lecard_nested_cv_runtime_20261111/lecard_nested_cv/train_lse.py",
+      "sha256": "2f6bcefbc6bfc32ea5a44e34a6c1519753f016886b489b19bee1e20d175b1a80",
+      "transformation": "byte-preserved"
+    },
+    "lecard_no_interaction_20261113/checkpoint_init.py": {
+      "source": "lecard_no_interaction_20261113/checkpoint_init.py",
+      "sha256": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+      "transformation": "byte-preserved"
+    },
+    "lecard_no_interaction_20261113/config.py": {
+      "source": "lecard_no_interaction_20261113/config.py",
+      "sha256": "ba0a4bde33f908283479ca27f5c21a951a678833f9bf2bf9f9202a6c665801f7",
+      "transformation": "byte-preserved"
+    },
+    "lecard_no_interaction_20261113/data.py": {
+      "source": "lecard_no_interaction_20261113/data.py",
+      "sha256": "e553b6e2cbc818962feea3023e38ab1300c61bff071db919133342615f3437e0",
+      "transformation": "byte-preserved"
+    },
+    "lecard_no_interaction_20261113/eval_fusion.py": {
+      "source": "lecard_no_interaction_20261113/eval_fusion.py",
+      "sha256": "8910ce5596a8936a3215705ae539e7bb7a9efd79544ecdb6205d5a374f0dbe70",
+      "transformation": "byte-preserved"
+    },
+    "lecard_no_interaction_20261113/LICENSE": {
+      "source": "lecard_no_interaction_20261113/LICENSE",
+      "sha256": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+      "transformation": "byte-preserved"
+    },
+    "lecard_no_interaction_20261113/losses.py": {
+      "source": "lecard_no_interaction_20261113/losses.py",
+      "sha256": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+      "transformation": "byte-preserved"
+    },
+    "lecard_no_interaction_20261113/lse_model.py": {
+      "source": "lecard_no_interaction_20261113/lse_model.py",
+      "sha256": "c21545947d2d34acd1d729107db8b475bb2c2c7e107a40986db600665976e7b9",
+      "transformation": "byte-preserved"
+    },
+    "lecard_no_interaction_20261113/recalibrate_cached_fusion.py": {
+      "source": "lecard_no_interaction_20261113/recalibrate_cached_fusion.py",
+      "sha256": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+      "transformation": "byte-preserved"
+    },
+    "lecard_no_interaction_20261113/requirements.txt": {
+      "source": "lecard_no_interaction_20261113/requirements.txt",
+      "sha256": "80f10ec36fa67d1d6fb300c31723a77ad745e934dd7215fc4e34b59bee562fd3",
+      "transformation": "byte-preserved"
+    },
+    "lecard_no_interaction_20261113/run_lecard_nested_cv.py": {
+      "source": "lecard_no_interaction_20261113/run_lecard_nested_cv.py",
+      "sha256": "c32b64e3d462efb77c1102b0785194db226245dfac5e3a47f5c7d527df10f19d",
+      "transformation": "byte-preserved"
+    },
+    "lecard_no_interaction_20261113/schema.py": {
+      "source": "lecard_no_interaction_20261113/schema.py",
+      "sha256": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+      "transformation": "byte-preserved"
+    },
+    "lecard_no_interaction_20261113/train_lse.py": {
+      "source": "lecard_no_interaction_20261113/train_lse.py",
+      "sha256": "374d75f6787c6e955f2ebc6533b9839f2f38d2d1b858851b66f778254eb96e7a",
+      "transformation": "byte-preserved"
+    },
+    "lecard_sailer_20261114/config.py": {
+      "source": "lecard_sailer_20261114/config.py",
+      "sha256": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+      "transformation": "byte-preserved"
+    },
+    "lecard_sailer_20261114/eval_fusion.py": {
+      "source": "lecard_sailer_20261114/eval_fusion.py",
+      "sha256": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+      "transformation": "byte-preserved"
+    },
+    "lecard_sailer_20261114/eval_sailer_locked_cv.py": {
+      "source": "lecard_sailer_20261114/eval_sailer_locked_cv.py",
+      "sha256": "be8ab82bbad98931cdbecb2d49ac01c22d0a1f2aba6a87e99efaf4faf2e4c630",
+      "transformation": "byte-preserved"
+    },
+    "lecard_sailer_20261114/LICENSE": {
+      "source": "lecard_sailer_20261114/LICENSE",
+      "sha256": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+      "transformation": "byte-preserved"
+    },
+    "lecard_sailer_20261114/recalibrate_cached_fusion.py": {
+      "source": "lecard_sailer_20261114/recalibrate_cached_fusion.py",
+      "sha256": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+      "transformation": "byte-preserved"
+    },
+    "lecard_sailer_20261114/reference_manifest.json": {
+      "source": "lecard_sailer_20261114/reference_manifest.json",
+      "sha256": "599de461761e9105a1f856fd9a4f0c1d2f77452629836b5e55389bece16fde31",
+      "transformation": "byte-preserved"
+    },
+    "lecard_sailer_20261114/reference_summary.json": {
+      "source": "lecard_sailer_20261114/reference_summary.json",
+      "sha256": "8965d9aabfa22a9da9e76d46baaf22e08f81b60467acf6416a9c19a45757eeb5",
+      "transformation": "byte-preserved"
+    },
+    "lecard_sailer_20261114/requirements.txt": {
+      "source": "lecard_sailer_20261114/requirements.txt",
+      "sha256": "2735f4cb77c1cd2c8d4cfa1e8d0804cce714103e0ef06de7fc68e3858977b670",
+      "transformation": "byte-preserved"
+    },
+    "lecard_sailer_20261114/run_cross_encoder_nested_cv.py": {
+      "source": "lecard_sailer_20261114/run_cross_encoder_nested_cv.py",
+      "sha256": "af78c8566cc4aa3aa10e5a413f5fb0fa06e7c37bbcb25aeca66108a5737f83a6",
+      "transformation": "byte-preserved"
+    },
+    "lecard_sailer_20261114/run_lecard_nested_cv.py": {
+      "source": "lecard_sailer_20261114/run_lecard_nested_cv.py",
+      "sha256": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+      "transformation": "byte-preserved"
+    },
+    "lecard_sailer_20261114/sailer_checkpoint.py": {
+      "source": "lecard_sailer_20261114/sailer_checkpoint.py",
+      "sha256": "1c256803e9083cc06884ec8a2eaa9ca4ddbaede08e49c9fc7affd93faea9b248",
+      "transformation": "byte-preserved"
+    },
+    "lecard_sailer_20261114/\u4f7f\u7528\u8bf4\u660e.md": {
+      "source": "lecard_sailer_20261114/\u4f7f\u7528\u8bf4\u660e.md",
+      "sha256": "8f0aaec0a2e939d9884b44dbc5afc7a0730b8665530b5d25f6431b3036d22f7a",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/checkpoint_init.py": {
+      "source": "lecard_seed_repeats_20261119/checkpoint_init.py",
+      "sha256": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/config.py": {
+      "source": "lecard_seed_repeats_20261119/config.py",
+      "sha256": "8c2832822760a9b940be43ab23f72d56b3a9edfb97622be774d888d0d897d0d4",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/data.py": {
+      "source": "lecard_seed_repeats_20261119/data.py",
+      "sha256": "e553b6e2cbc818962feea3023e38ab1300c61bff071db919133342615f3437e0",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/eval_fusion.py": {
+      "source": "lecard_seed_repeats_20261119/eval_fusion.py",
+      "sha256": "17f06e5ff54443d381616e2d7c0b48f733d0cebfd2f051a18081d4d7649b1738",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/LICENSE": {
+      "source": "lecard_seed_repeats_20261119/LICENSE",
+      "sha256": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/losses.py": {
+      "source": "lecard_seed_repeats_20261119/losses.py",
+      "sha256": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/lse_model.py": {
+      "source": "lecard_seed_repeats_20261119/lse_model.py",
+      "sha256": "b95fa73943d732899ff33630e1d3b2c64fc4e8e7e2d852102ff74a888052b6ce",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/recalibrate_cached_fusion.py": {
+      "source": "lecard_seed_repeats_20261119/recalibrate_cached_fusion.py",
+      "sha256": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/reference_lexical_scores.json": {
+      "source": "lecard_seed_repeats_20261119/reference_lexical_scores.json",
+      "sha256": "56c8e22cedb7ca39094c90b4a85471b558064e7432badb2b2fc3644695b9b385",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/reference_split.json": {
+      "source": "lecard_seed_repeats_20261119/reference_split.json",
+      "sha256": "86a86ad574f5c2caadffc9b9d183df0d62764fc0ff9131b29d9da5293a1853c8",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/requirements.txt": {
+      "source": "lecard_seed_repeats_20261119/requirements.txt",
+      "sha256": "80f10ec36fa67d1d6fb300c31723a77ad745e934dd7215fc4e34b59bee562fd3",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/run_lecard_nested_cv.py": {
+      "source": "lecard_seed_repeats_20261119/run_lecard_nested_cv.py",
+      "sha256": "506eeb914468ab743dfca5635747b0799ff904c48b34dfa7b6fdd6d804b340c2",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/run_lecard_seed_repeat.py": {
+      "source": "lecard_seed_repeats_20261119/run_lecard_seed_repeat.py",
+      "sha256": "fd1ef7dce32c45d30c401d388c3e69317d0c0886553e5a0239b2d04ce33c7cdf",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/schema.py": {
+      "source": "lecard_seed_repeats_20261119/schema.py",
+      "sha256": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/tests/test_seed_repeat.py": {
+      "source": "lecard_seed_repeats_20261119/tests/test_seed_repeat.py",
+      "sha256": "2ff4044cb2473d44e4ca01493c69f0d94b1e707227254423c0e4f6ea5d6fa75a",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/train_lse.py": {
+      "source": "lecard_seed_repeats_20261119/train_lse.py",
+      "sha256": "2f6bcefbc6bfc32ea5a44e34a6c1519753f016886b489b19bee1e20d175b1a80",
+      "transformation": "byte-preserved"
+    },
+    "lecard_seed_repeats_20261119/\u4f7f\u7528\u8bf4\u660e.md": {
+      "source": "lecard_seed_repeats_20261119/\u4f7f\u7528\u8bf4\u660e.md",
+      "sha256": "5e46c543027765baf73cf141b9089cb137d16ecd0320d8e0f637670b36c56a85",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cost_benchmark_20261122/eval_fusion.py": {
+      "source": "lecardv2_cost_benchmark_20261122/eval_fusion.py",
+      "sha256": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cost_benchmark_20261122/package.json": {
+      "source": "lecardv2_cost_benchmark_20261122/package.json",
+      "sha256": "08955fe7860015aaa9154c18760a9672071c3d348ee5667e9b9eb27909356dbb",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cost_benchmark_20261122/recalibrate_cached_fusion.py": {
+      "source": "lecardv2_cost_benchmark_20261122/recalibrate_cached_fusion.py",
+      "sha256": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cost_benchmark_20261122/reference.json": {
+      "source": "lecardv2_cost_benchmark_20261122/reference.json",
+      "sha256": "1a052abda37575a6dd6233c71e34854a01d68d154ed6c84e7e50938febd89b79",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cost_benchmark_20261122/run_lecardv2_cost_benchmark.py": {
+      "source": "lecardv2_cost_benchmark_20261122/run_lecardv2_cost_benchmark.py",
+      "sha256": "45fd76b4583397fc983348780d5a43daa3387fdb2853868aadd65758e87bae9c",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cost_benchmark_20261122/\u4f7f\u7528\u8bf4\u660e.md": {
+      "source": "lecardv2_cost_benchmark_20261122/\u4f7f\u7528\u8bf4\u660e.md",
+      "sha256": "d9fa696e9163e14fce46db2259edc4732debfeaa4e4593e21b24fd3ba244ac69",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/config.py": {
+      "source": "lecardv2_cross_encoder_20261118/config.py",
+      "sha256": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/eval_fusion.py": {
+      "source": "lecardv2_cross_encoder_20261118/eval_fusion.py",
+      "sha256": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/experiment_plan.json": {
+      "source": "lecardv2_cross_encoder_20261118/experiment_plan.json",
+      "sha256": "e86369e1a39aa05197537fb3393d7a2d818968994c34218263bb7e3b9e447547",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/LICENSE": {
+      "source": "lecardv2_cross_encoder_20261118/LICENSE",
+      "sha256": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/recalibrate_cached_fusion.py": {
+      "source": "lecardv2_cross_encoder_20261118/recalibrate_cached_fusion.py",
+      "sha256": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/reference_effective_split.json": {
+      "source": "lecardv2_cross_encoder_20261118/reference_effective_split.json",
+      "sha256": "1743b99de4820a50a29aa5e1b4680dc63d87a1aaf8235ac662d56ff12406b016",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/reference_manifest.json": {
+      "source": "lecardv2_cross_encoder_20261118/reference_manifest.json",
+      "sha256": "ba193b7f0f2296a9711af94eebfa85245cfa6d30273d448e9cadd699e8822463",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/reference_split.json": {
+      "source": "lecardv2_cross_encoder_20261118/reference_split.json",
+      "sha256": "c311129731ce8f02e45205ab2a79f25d3006016012ad865d88efc66063243192",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/requirements.txt": {
+      "source": "lecardv2_cross_encoder_20261118/requirements.txt",
+      "sha256": "094fcd275b649e3b6e17672734246a4b72b417f4103d6afc37fef30d23d69b04",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/run_cross_encoder_lecardv2.py": {
+      "source": "lecardv2_cross_encoder_20261118/run_cross_encoder_lecardv2.py",
+      "sha256": "bc5ec9e9be182109ccd9ce1fc379ac5f630ce2a9f0126a69a2197d52e1e59fc8",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/run_cross_encoder_nested_cv.py": {
+      "source": "lecardv2_cross_encoder_20261118/run_cross_encoder_nested_cv.py",
+      "sha256": "af78c8566cc4aa3aa10e5a413f5fb0fa06e7c37bbcb25aeca66108a5737f83a6",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/run_lecard_nested_cv.py": {
+      "source": "lecardv2_cross_encoder_20261118/run_lecard_nested_cv.py",
+      "sha256": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/tests/test_cross_encoder_lecardv2.py": {
+      "source": "lecardv2_cross_encoder_20261118/tests/test_cross_encoder_lecardv2.py",
+      "sha256": "d52dadea85186ca77b264c59b06c9e41ce5226e5a69353b48c96f822df4e6625",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/train_cross_encoder.py": {
+      "source": "lecardv2_cross_encoder_20261118/train_cross_encoder.py",
+      "sha256": "4c5afc0b13ee050840a5817cc60ffe47e60a7daeb24f5f9530eb7525af0157a4",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_cross_encoder_20261118/\u4f7f\u7528\u8bf4\u660e.md": {
+      "source": "lecardv2_cross_encoder_20261118/\u4f7f\u7528\u8bf4\u660e.md",
+      "sha256": "4179d52bf6ee60870250285a1320e30779c56254e64fa04d3844a04d41f069f3",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/checkpoint_init.py": {
+      "source": "lecardv2_disjoint_validation_20261115/checkpoint_init.py",
+      "sha256": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/config.py": {
+      "source": "lecardv2_disjoint_validation_20261115/config.py",
+      "sha256": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/data.py": {
+      "source": "lecardv2_disjoint_validation_20261115/data.py",
+      "sha256": "524144c8370187331e2a2e820710f2ee83636e72f79f135709cba13e779955bc",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/eval_fusion.py": {
+      "source": "lecardv2_disjoint_validation_20261115/eval_fusion.py",
+      "sha256": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/losses.py": {
+      "source": "lecardv2_disjoint_validation_20261115/losses.py",
+      "sha256": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/lse_model.py": {
+      "source": "lecardv2_disjoint_validation_20261115/lse_model.py",
+      "sha256": "7e0a00aec23b9ddb412f2744075510c1bbe71afed60cfba6c75f6af0932f9c59",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/recalibrate_cached_fusion.py": {
+      "source": "lecardv2_disjoint_validation_20261115/recalibrate_cached_fusion.py",
+      "sha256": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/reference_split.json": {
+      "source": "lecardv2_disjoint_validation_20261115/reference_split.json",
+      "sha256": "c311129731ce8f02e45205ab2a79f25d3006016012ad865d88efc66063243192",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/run_lecard_nested_cv.py": {
+      "source": "lecardv2_disjoint_validation_20261115/run_lecard_nested_cv.py",
+      "sha256": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/run_lecardv2_disjoint_validation.py": {
+      "source": "lecardv2_disjoint_validation_20261115/run_lecardv2_disjoint_validation.py",
+      "sha256": "6e832da00edd339f4b50942436445090eb74194419219a3654f29c082a96eb08",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/schema.py": {
+      "source": "lecardv2_disjoint_validation_20261115/schema.py",
+      "sha256": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/tests/test_disjoint_validation.py": {
+      "source": "lecardv2_disjoint_validation_20261115/tests/test_disjoint_validation.py",
+      "sha256": "1afe93e72c4f3f9a8239d8d90dce95504c07661d55da5dcf91359bb1868645fc",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/tests/test_fold_training_contract.py": {
+      "source": "lecardv2_disjoint_validation_20261115/tests/test_fold_training_contract.py",
+      "sha256": "661e5d491b2e485f6b445a26a2ee18c90b718014dae70b685f93883143cf9af0",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_disjoint_validation_20261115/train_lse.py": {
+      "source": "lecardv2_disjoint_validation_20261115/train_lse.py",
+      "sha256": "02da8002f33214ac7a48b3b8be66df9c016314b0ad4fa7f763b6cc571e52a1b6",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_sailer_20261118/config.py": {
+      "source": "lecardv2_sailer_20261118/config.py",
+      "sha256": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_sailer_20261118/eval_fusion.py": {
+      "source": "lecardv2_sailer_20261118/eval_fusion.py",
+      "sha256": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_sailer_20261118/LICENSE": {
+      "source": "lecardv2_sailer_20261118/LICENSE",
+      "sha256": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_sailer_20261118/recalibrate_cached_fusion.py": {
+      "source": "lecardv2_sailer_20261118/recalibrate_cached_fusion.py",
+      "sha256": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_sailer_20261118/reference_manifest.json": {
+      "source": "lecardv2_sailer_20261118/reference_manifest.json",
+      "sha256": "ba193b7f0f2296a9711af94eebfa85245cfa6d30273d448e9cadd699e8822463",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_sailer_20261118/reference_split.json": {
+      "source": "lecardv2_sailer_20261118/reference_split.json",
+      "sha256": "c311129731ce8f02e45205ab2a79f25d3006016012ad865d88efc66063243192",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_sailer_20261118/requirements.txt": {
+      "source": "lecardv2_sailer_20261118/requirements.txt",
+      "sha256": "2735f4cb77c1cd2c8d4cfa1e8d0804cce714103e0ef06de7fc68e3858977b670",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_sailer_20261118/run_lecard_nested_cv.py": {
+      "source": "lecardv2_sailer_20261118/run_lecard_nested_cv.py",
+      "sha256": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_sailer_20261118/run_sailer_lecardv2.py": {
+      "source": "lecardv2_sailer_20261118/run_sailer_lecardv2.py",
+      "sha256": "469a933a1f8ec18806ac0e50d2d0be36d8ddf4bf3efd59564cf3729e8f12c5f7",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_sailer_20261118/sailer_checkpoint.py": {
+      "source": "lecardv2_sailer_20261118/sailer_checkpoint.py",
+      "sha256": "1c256803e9083cc06884ec8a2eaa9ca4ddbaede08e49c9fc7affd93faea9b248",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_sailer_20261118/tests/test_sailer_lecardv2.py": {
+      "source": "lecardv2_sailer_20261118/tests/test_sailer_lecardv2.py",
+      "sha256": "81a16d77fcd58adc97f65279589909e88494520b9089738381a20d5e4d9ce592",
+      "transformation": "byte-preserved"
+    },
+    "lecardv2_sailer_20261118/\u4f7f\u7528\u8bf4\u660e.md": {
+      "source": "lecardv2_sailer_20261118/\u4f7f\u7528\u8bf4\u660e.md",
+      "sha256": "d541a15b4691bca111f5a4193e3d6bb2d7ea2790827e0b9c7961a267600db58c",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/checkpoint_init.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/checkpoint_init.py",
+      "sha256": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/config.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/config.py",
+      "sha256": "caa138d4cb4f05aed4283a140bfc7b1aa4d5d9d4e705e08442b4ee9b4c8bdd78",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/data.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/data.py",
+      "sha256": "524144c8370187331e2a2e820710f2ee83636e72f79f135709cba13e779955bc",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/eval_fusion.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/eval_fusion.py",
+      "sha256": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/eval_lecard.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/eval_lecard.py",
+      "sha256": "44bdfa3fe7700c2b63f881188e052cecc038eaf9c9283e73c3be6d02afa61f90",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/eval_sailer_locked_cv.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/eval_sailer_locked_cv.py",
+      "sha256": "be8ab82bbad98931cdbecb2d49ac01c22d0a1f2aba6a87e99efaf4faf2e4c630",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/losses.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/losses.py",
+      "sha256": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/lse_model.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/lse_model.py",
+      "sha256": "7e0a00aec23b9ddb412f2744075510c1bbe71afed60cfba6c75f6af0932f9c59",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/prepare_lecard.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/prepare_lecard.py",
+      "sha256": "f1144d5c53468ef1c4d31fb66c9e9e594d280f5ad1f75001ba8c1ea183043020",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/prepare_lecardv2.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/prepare_lecardv2.py",
+      "sha256": "6086d6b1065329b853db5dde19d3694a8c431de8bc21693e0df2d3eee0708f4f",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/recalibrate_cached_fusion.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/recalibrate_cached_fusion.py",
+      "sha256": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/run_cross_encoder_nested_cv.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/run_cross_encoder_nested_cv.py",
+      "sha256": "af78c8566cc4aa3aa10e5a413f5fb0fa06e7c37bbcb25aeca66108a5737f83a6",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/run_lecard_nested_cv.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/run_lecard_nested_cv.py",
+      "sha256": "883c87ed2ee98bc9c1bcdf53f967a4658af9b4a4ee92a36c2b84f7200e6df5e6",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/sailer_checkpoint.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/sailer_checkpoint.py",
+      "sha256": "1c256803e9083cc06884ec8a2eaa9ca4ddbaede08e49c9fc7affd93faea9b248",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/schema.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/schema.py",
+      "sha256": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/summarize_ablation.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/summarize_ablation.py",
+      "sha256": "7c450c3dae41741ac4272aeb87020760d44f99e00dc79fe735feedd740920618",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/summarize_label_group.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/summarize_label_group.py",
+      "sha256": "d98661dd4e3aee5e52c263da08269c5c624a6fbe75f491993c88b0434d336916",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/summarize_main_results.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/summarize_main_results.py",
+      "sha256": "df334a4183936ecdbd979dacade566f0d7abca5d6942c1212f871e524e707aa9",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/train_cross_encoder.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/train_cross_encoder.py",
+      "sha256": "4c5afc0b13ee050840a5817cc60ffe47e60a7daeb24f5f9530eb7525af0157a4",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/train_lse.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/train_lse.py",
+      "sha256": "02da8002f33214ac7a48b3b8be66df9c016314b0ad4fa7f763b6cc571e52a1b6",
+      "transformation": "byte-preserved"
+    },
+    "LICENSE": {
+      "source": "\u516c\u5f00\u4ee3\u7801/LICENSE",
+      "sha256": "3433d96298df811c186918ebdeb972da656a685ad5c922a3cefe61a05618a53f",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/tests/test_cached_recalibration.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/tests/test_cached_recalibration.py",
+      "sha256": "793753e83962098470db9dc39fa8746f34dafbc19ac4c250c2c7062cbb13c477",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/tests/test_cross_encoder_nested_cv.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/tests/test_cross_encoder_nested_cv.py",
+      "sha256": "449b9551bdd59c5a6429b3f4aacc98d84b5c091e43065bb08fb8d4b2029042b3",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/tests/test_cross_encoder_training.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/tests/test_cross_encoder_training.py",
+      "sha256": "62f190807fc6a5cbab344f531588043ab82412d1bdd42ed983112659f33644a0",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/tests/test_eval_fusion_figure3_export.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/tests/test_eval_fusion_figure3_export.py",
+      "sha256": "e17c02690ffc2165d4e296bcf33d8d3b6c5d96edd281bc2e4320433bf209e631",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/tests/test_eval_score_ties.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/tests/test_eval_score_ties.py",
+      "sha256": "1baba8f616b5e49f85416b7fd34d2f3fc6dee7e99150f900f92e967180712dab",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/tests/test_flat_concat.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/tests/test_flat_concat.py",
+      "sha256": "4aa0ea1837422fbad27ec83be29b2600af4a7ae6fd495bee7ec884c3ad4a87cb",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/tests/test_fold_training_contract.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/tests/test_fold_training_contract.py",
+      "sha256": "661e5d491b2e485f6b445a26a2ee18c90b718014dae70b685f93883143cf9af0",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/tests/test_nested_cv.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/tests/test_nested_cv.py",
+      "sha256": "e138555fcbfc4c64e6b69f9567e95c8940f804d3dac56c1f109861464d1c124e",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/tests/test_node_interaction.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/tests/test_node_interaction.py",
+      "sha256": "0b7db7282b4c6ad85f7674d154f0520179377501ee10839bdc17784b4e6de2c9",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/tests/test_prepare_lecard.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/tests/test_prepare_lecard.py",
+      "sha256": "5155d1feeb37bbab9783a1c98cedf8148ec67763b8304d5dc7cc40bf0232f9dd",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/tests/test_release_hygiene.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/tests/test_release_hygiene.py",
+      "sha256": "ec3b95941aaff9baf8236e6b0e840af36af8c42c9462a00414219c6cbe10f184",
+      "transformation": "byte-preserved"
+    },
+    "\u516c\u5f00\u4ee3\u7801/tests/test_sailer_locked_cv.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/tests/test_sailer_locked_cv.py",
+      "sha256": "10188db8f40fd5a61f2f1d30601915b909a17b53521331ac1a5626f9a37a8198",
+      "transformation": "byte-preserved"
+    },
+    "tools/prepare_lecard.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/prepare_lecard.py",
+      "sha256": "f1144d5c53468ef1c4d31fb66c9e9e594d280f5ad1f75001ba8c1ea183043020",
+      "transformation": "byte-preserved"
+    },
+    "tools/prepare_lecardv2.py": {
+      "source": "\u516c\u5f00\u4ee3\u7801/prepare_lecardv2.py",
+      "sha256": "6086d6b1065329b853db5dde19d3694a8c431de8bc21693e0df2d3eee0708f4f",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/consolidate_experiment_tables.py": {
+      "source": "\u5206\u6790\u811a\u672c/consolidate_experiment_tables.py",
+      "sha256": "21b74d966bbb50da69d9586e9fa95404240f0f240935eb32fad244e04b295eac",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_lecard_cost_benchmark.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_lecard_cost_benchmark.py",
+      "sha256": "c8715e8b1350d0e51036df820a3d08b7a82ef10cc3417bade881f0603f98421f",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/eval_lecardv2_sailer_fusion.py": {
+      "source": "\u5206\u6790\u811a\u672c/eval_lecardv2_sailer_fusion.py",
+      "sha256": "c25c51950730b9fb4a3bfa259caec37bc6e32d4cf028b6eea3868da8a37e1d29",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_lecardv2_sailer_statistics.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_lecardv2_sailer_statistics.py",
+      "sha256": "82d6abb0dd676e9b130345cad0f22011da41f84c16b1535affdd7e376f5333bc",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/audit_lecardv2_sailer.py": {
+      "source": "\u5206\u6790\u811a\u672c/audit_lecardv2_sailer.py",
+      "sha256": "2ac7198f4ea2ec206946268d1019fad0efb37e58ece0332d314b17cb5f0191c4",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/audit_lecardv2_disjoint_validation.py": {
+      "source": "\u5206\u6790\u811a\u672c/audit_lecardv2_disjoint_validation.py",
+      "sha256": "9d7fe371d02a9ec251d681cda0be147ac162c9af73dfffb2c22f5417ef8aa3c3",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_ablation_statistics.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_ablation_statistics.py",
+      "sha256": "0ff559e6994ab6b932627fb4e79c45aaa3a7e89e53fae785c81c227f793e368b",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/audit_node_interaction_summary.py": {
+      "source": "\u5206\u6790\u811a\u672c/audit_node_interaction_summary.py",
+      "sha256": "875cb5c51292278a16a59d02ded2d0d23f5ba1915b2cc5544f9e9f66c88b3255",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/eval_sailer_evidence_fusion.py": {
+      "source": "\u5206\u6790\u811a\u672c/eval_sailer_evidence_fusion.py",
+      "sha256": "522089254afebe79caf6c3d5622722c6b5ca4dde5019a7ad7f640427cf700cde",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_sailer_statistics.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_sailer_statistics.py",
+      "sha256": "65d4fa608b1d2217d093f5b520ba94d2a805e2874e419797752dc00da0667d11",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/audit_sailer_results.py": {
+      "source": "\u5206\u6790\u811a\u672c/audit_sailer_results.py",
+      "sha256": "8506b234cbf27b1f124309c08ea0669de5e2c2741e98654a334bd5b6542e719e",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_lecardv2_cross_encoder_statistics.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_lecardv2_cross_encoder_statistics.py",
+      "sha256": "cddba32ece77428b6739abb257fa087ebca7e65f9950b812852e0a2d3d793736",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/audit_lecardv2_cross_encoder.py": {
+      "source": "\u5206\u6790\u811a\u672c/audit_lecardv2_cross_encoder.py",
+      "sha256": "026f98a08a7b9461b1a25d8204a4e070c12d5ef2d9d710c0461a49e155c3cb63",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_sailer_equal_weight.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_sailer_equal_weight.py",
+      "sha256": "c9bf9539ecaa2766884c3eba51983ff13449451889eccbbf1cf117c395ebbe82",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_sailer_fusion_statistics.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_sailer_fusion_statistics.py",
+      "sha256": "8398837e95c6ec69d0def4e16f24454ab589e609d2ade95451c0e80b019aec8c",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_cross_encoder_statistics.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_cross_encoder_statistics.py",
+      "sha256": "ac24285f79ad8b7e6f1f500e319ade92b92722b96d9f9749ecd51540bc87ec2d",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_lexical_equal_weight.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_lexical_equal_weight.py",
+      "sha256": "686c68af8c33c1a1bec1e0eec3e37eeada9a76a5ad96367fe14e52f75d8be6d8",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_lecardv2_charge_groups.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_lecardv2_charge_groups.py",
+      "sha256": "748fb2cca12eaaa27499af152c92bdf4155d5abeac6f936807c05dff3d89e022",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_lecardv2_rrf.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_lecardv2_rrf.py",
+      "sha256": "717cca85c25a129f279e14d484106a64cb8fd6ee30646aed6b7ff836a8beea64",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/summarize_lecardv2_seed_repeats.py": {
+      "source": "\u5206\u6790\u811a\u672c/summarize_lecardv2_seed_repeats.py",
+      "sha256": "204df0a720fede661fef0d2936618f1fa6653e92845222c9b909ee682a2a3ea8",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/audit_lecardv2_seed_repeat.py": {
+      "source": "\u5206\u6790\u811a\u672c/audit_lecardv2_seed_repeat.py",
+      "sha256": "6ff51ebafe62e564fda38e15e50ebf8cf8fe0a00150d0547b51180c7da50d0b2",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/prepare_lecardv2_seed_repeats.py": {
+      "source": "\u5206\u6790\u811a\u672c/prepare_lecardv2_seed_repeats.py",
+      "sha256": "aa4607d75f612b8eae6747726c9d0751184cd0f7068c533a8c272e5330794a3a",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_lecardv2_equal_weight.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_lecardv2_equal_weight.py",
+      "sha256": "68a40bba7faffda3154cda4f3f30ca0dddc0e65598556fd40dd6c6a1b20ceb5d",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/diagnose_lecardv2_disjoint_calibration_size.py": {
+      "source": "\u5206\u6790\u811a\u672c/diagnose_lecardv2_disjoint_calibration_size.py",
+      "sha256": "3b14ddb33d401909e33d4f50d0169b4883c1011c38a67af1151ceddca3488f20",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_lecardv2_disjoint_statistics.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_lecardv2_disjoint_statistics.py",
+      "sha256": "345ab648adf26c8ca0bbe66414cf07148dd4eebef853030a02dc133f98984b4c",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/diagnose_lecardv2_calibration_size.py": {
+      "source": "\u5206\u6790\u811a\u672c/diagnose_lecardv2_calibration_size.py",
+      "sha256": "a485886e99d4bab90834ef0dd9a840be1e13198b5453ff712c6256099989b142",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/diagnose_calibration_size.py": {
+      "source": "\u5206\u6790\u811a\u672c/diagnose_calibration_size.py",
+      "sha256": "edbe21b09e0dd034d8c246fdfb23eb7e319d1e987ecad3f90e297e693a3720b6",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/analyze_lecard_main_comparison.py": {
+      "source": "\u5206\u6790\u811a\u672c/analyze_lecard_main_comparison.py",
+      "sha256": "c639322bdb52f263de87480e9654b6560a51c920f8df0157fff70e0e2175ae29",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/summarize_lecard_seed_repeats.py": {
+      "source": "\u5206\u6790\u811a\u672c/summarize_lecard_seed_repeats.py",
+      "sha256": "520624cac353546e63490b9570a3733f52f709595ff1c5febeafd463fc85b10b",
+      "transformation": "byte-preserved"
+    },
+    "\u5206\u6790\u811a\u672c/audit_lecard_seed_repeat.py": {
+      "source": "\u5206\u6790\u811a\u672c/audit_lecard_seed_repeat.py",
+      "sha256": "17792de9cf02040655a7e556a9044f167ef6b6aea78be48343f07265cc2974a2",
+      "transformation": "byte-preserved"
+    },
+    "analysis_statistics.py": {
+      "transformation": "AST-selected exact function source segments",
+      "sources": [
+        {
+          "source": "\u516c\u5f00\u4ee3\u7801/summarize_main_results.py",
+          "sha256": "df334a4183936ecdbd979dacade566f0d7abca5d6942c1212f871e524e707aa9"
+        },
+        {
+          "source": "\u5206\u6790\u811a\u672c/analyze_ablation_statistics.py",
+          "sha256": "0ff559e6994ab6b932627fb4e79c45aaa3a7e89e53fae785c81c227f793e368b"
+        }
+      ]
+    },
+    "results/paper_tables.json": {
+      "source": "\u5f85\u6838\u67e5\u7ed3\u679c/unified_experiment_tables_20261122/tables.json",
+      "sha256": "81e14a146cac73a307a8914436d6795597d8abc424ed8ebbb2f4ff112fcbc663",
+      "transformation": "Preserve numerical tables; replace paths and omit machine UUID/hostname metadata"
+    },
+    "results/query_metrics.csv": {
+      "transformation": "Numeric-only projection of recorded results",
+      "source_sha256": {
+        "summary.json": "d587c9e771fbd3548dfd0c3cc237a6295568d9c9c83ab62259e5a0d630a525f4",
+        "lecard_fixed_split_seed43_20261119/summary.json": "a3f6442abd1d7a8038c8e3275a3842d4c59ac949e0d7119b8bea4780cb4986c2",
+        "lecard_fixed_split_seed44_20261119/summary.json": "0aa6827bca5a9e682bac6e1a172caf151f6818dd602e133ef637180dfd750ef8",
+        "lecard_seed_repeats_analysis_20261120/analysis.json": "0a5e565da4e90314bd3e7df6fe796a9eb12a001557679b12b446f575413c6987",
+        "lecardv2_disjoint_validation_20261115/result.json": "2dc2169074b9c45625ca58ab34b0a09fae4d237c5ee91d75e129d4ce793d48bf",
+        "lecardv2_disjoint_seed43_20261116/result.json": "f47db15ea526c03bedd9bfea5ee08ad70754cc95c1820c3239c36801d840cc3b",
+        "lecardv2_disjoint_seed44_20261116/result.json": "d8061eafdac4abdb4f7bb8dfcd31af41b53b75c80d9a9c8fbcb2bc9faf4ffa50",
+        "lecardv2_seed_repeats_analysis_20261118/analysis.json": "6060c9a9ea9234d1ace88a9847b21b3fe6d0646c67adcbd9b5dbc2ec1921872d",
+        "lecard_cross_encoder_statistics_20261114/analysis.json": "26028943b96b69efbcb5bcc8676e9a3701a8466edd3f7442089961ac4d04230c",
+        "lecard_sailer_statistics_20261115/analysis.json": "56d3d24949c9419b50c153bd27c34f48de7b1455e5556ec9a36583c7bf583bb8",
+        "lecardv2_cross_encoder_audit_20261119/audit.json": "ceb4f2b25ea53a468e0f8fe7d6fe9fc508e27f3d758254bffac489bbebb2fcab",
+        "lecardv2_sailer_audit_20261118/audit.json": "ebe3f83c97668dd81b2109495fa4fba8718934f36817f844afecf800b4672943",
+        "lecard_main_comparison_statistics_20261120/analysis.json": "b2644bacef55b68133509ce6194e19d758eea1fd3e4c599a98ce4e452c36c725",
+        "lecardv2_disjoint_statistics_20261116/analysis.json": "38ca95558706f0c0ca12e1d793299c21404c5e0b50f00693331c840c86757d4b"
+      }
+    },
+    "results/numerical_reference.json": {
+      "transformation": "Numeric-only projection of recorded results",
+      "source_sha256": {
+        "summary.json": "d587c9e771fbd3548dfd0c3cc237a6295568d9c9c83ab62259e5a0d630a525f4",
+        "lecard_fixed_split_seed43_20261119/summary.json": "a3f6442abd1d7a8038c8e3275a3842d4c59ac949e0d7119b8bea4780cb4986c2",
+        "lecard_fixed_split_seed44_20261119/summary.json": "0aa6827bca5a9e682bac6e1a172caf151f6818dd602e133ef637180dfd750ef8",
+        "lecard_seed_repeats_analysis_20261120/analysis.json": "0a5e565da4e90314bd3e7df6fe796a9eb12a001557679b12b446f575413c6987",
+        "lecardv2_disjoint_validation_20261115/result.json": "2dc2169074b9c45625ca58ab34b0a09fae4d237c5ee91d75e129d4ce793d48bf",
+        "lecardv2_disjoint_seed43_20261116/result.json": "f47db15ea526c03bedd9bfea5ee08ad70754cc95c1820c3239c36801d840cc3b",
+        "lecardv2_disjoint_seed44_20261116/result.json": "d8061eafdac4abdb4f7bb8dfcd31af41b53b75c80d9a9c8fbcb2bc9faf4ffa50",
+        "lecardv2_seed_repeats_analysis_20261118/analysis.json": "6060c9a9ea9234d1ace88a9847b21b3fe6d0646c67adcbd9b5dbc2ec1921872d",
+        "lecard_cross_encoder_statistics_20261114/analysis.json": "26028943b96b69efbcb5bcc8676e9a3701a8466edd3f7442089961ac4d04230c",
+        "lecard_sailer_statistics_20261115/analysis.json": "56d3d24949c9419b50c153bd27c34f48de7b1455e5556ec9a36583c7bf583bb8",
+        "lecardv2_cross_encoder_audit_20261119/audit.json": "ceb4f2b25ea53a468e0f8fe7d6fe9fc508e27f3d758254bffac489bbebb2fcab",
+        "lecardv2_sailer_audit_20261118/audit.json": "ebe3f83c97668dd81b2109495fa4fba8718934f36817f844afecf800b4672943",
+        "lecard_main_comparison_statistics_20261120/analysis.json": "b2644bacef55b68133509ce6194e19d758eea1fd3e4c599a98ce4e452c36c725",
+        "lecardv2_disjoint_statistics_20261116/analysis.json": "38ca95558706f0c0ca12e1d793299c21404c5e0b50f00693331c840c86757d4b"
+      }
+    },
+    "references/lecardv2_expert_router_score_cache.json": {
+      "source": "\u5f85\u6838\u67e5\u7ed3\u679c/lecardv2_expert_router_score_cache.json",
+      "sha256": "61f8f5659d65cfddebc5fbf8fc62cbdbd732520a0d920919c95b2cce5495397a",
+      "transformation": "byte-preserved"
+    },
+    "results/figure3_query_source.csv": {
+      "source": "\u5f85\u6838\u67e5\u7ed3\u679c/lecardv2_charge_groups_20261118/figure3_query_source.csv",
+      "sha256": "0b36090bfa797bd813d260797516a297ee2030d7f3da471ab971d2fffc0cd460",
+      "transformation": "byte-preserved"
+    },
+    "results/timing_measurements.json": {
+      "transformation": "Numeric timing measurements only; omit predictions and machine metadata",
+      "source_sha256": {
+        "lecard_cost_benchmark_20261120/fold_1.json": "740b2cd4a8dcdf4b48acfef4c65ef091583c7c50667b975ed151ce736304b5fd",
+        "lecard_cost_benchmark_20261120/fold_2.json": "6ff1f6a81edced1a127b996a009b9cb7c7dc766e94578672b6b3f4d903313eae",
+        "lecard_cost_benchmark_20261120/fold_3.json": "04db8a7f1df09a6fca2c9668abd51171bd41ed824e8536225dd56f948d5b6d2a",
+        "lecard_cost_benchmark_20261120/fold_4.json": "a3883639fc0890aee9a157bb69616b7cb473e322943855d1b29267f557e2355e",
+        "lecard_cost_benchmark_20261120/fold_5.json": "c5f8ae108f55ad4b6928242a9eb0ad705695527006f14a1fe1c3607f89551b96",
+        "lecardv2_cost_benchmark_20261122/result.json": "886220d091f8c5d04411378686bc93282b31ac9a5361b4cd431e2fbb2e70856a"
+      }
+    }
+  },
+  "scope": "Code, preserved numeric references and numeric-only result projections",
+  "original_runtime_files_byte_preserved": true,
+  "case_text_included": false,
+  "model_weights_included": false,
+  "historical_paths_in_preserved_references": true,
+  "exact_processed_inputs_deposited": false,
+  "gpu_training_rerun": false
+}

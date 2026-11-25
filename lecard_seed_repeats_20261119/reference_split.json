@@ -1,0 +1,1221 @@
+{
+  "reference_id": "916d1bd99fe47ff4eaae8f7ef69d6b2a5c5014336fff4a9e759f185d2ac2b817",
+  "experiment": "lecard_fixed_split_training_seed_repeats_v1",
+  "reference_training_seed": 42,
+  "split_seed": 42,
+  "new_training_seeds": [
+    43,
+    44
+  ],
+  "reference_run_id": "538ac14b21221474affa004ecf72ff7b33a924daf6936cdc80da639f811bd152",
+  "query_count": 107,
+  "pair_count": 10718,
+  "settings": {
+    "folds": 5,
+    "early_stop_queries": 10,
+    "calibration_queries": 10,
+    "seed": 42,
+    "epochs": 8,
+    "patience": 3,
+    "batch_size": 96,
+    "lr": 2e-05,
+    "num_workers": 2,
+    "accumulation_steps": 1,
+    "model_name": "hfl/chinese-roberta-wwm-ext",
+    "input_mode": "raw_text+charges",
+    "device": "cuda",
+    "no_amp": false,
+    "alpha_step": 0.05,
+    "fusion_metric": "ndcg@10",
+    "lexical_text_mode": "legacy_fields"
+  },
+  "core_model_config": {
+    "BATCH_SIZE": 96,
+    "BEST_METRIC": "ndcg@10",
+    "BEST_METRIC_MODE": "max",
+    "CACHE_ENCODED_CASES": true,
+    "CASE_MARGIN": 0.3,
+    "COUNTERFACTUAL_NEG_WEIGHT": 2.0,
+    "DROPOUT": 0.1,
+    "DROP_LAST": false,
+    "EARLY_STOPPING_MIN_DELTA": 0.0001,
+    "EARLY_STOPPING_PATIENCE": 3,
+    "EASY_NEG_WEIGHT": 1.0,
+    "EPOCHS": 8,
+    "EVAL_THRESHOLDS": [
+      0.01,
+      0.02,
+      0.03,
+      0.04,
+      0.05,
+      0.06,
+      0.07,
+      0.08,
+      0.09,
+      0.1,
+      0.11,
+      0.12,
+      0.13,
+      0.14,
+      0.15,
+      0.16,
+      0.17,
+      0.18,
+      0.19,
+      0.2,
+      0.21,
+      0.22,
+      0.23,
+      0.24,
+      0.25,
+      0.26,
+      0.27,
+      0.28,
+      0.29,
+      0.3,
+      0.31,
+      0.32,
+      0.33,
+      0.34,
+      0.35,
+      0.36,
+      0.37,
+      0.38,
+      0.39,
+      0.4,
+      0.41,
+      0.42,
+      0.43,
+      0.44,
+      0.45,
+      0.46,
+      0.47,
+      0.48,
+      0.49,
+      0.5,
+      0.51,
+      0.52,
+      0.53,
+      0.54,
+      0.55,
+      0.56,
+      0.57,
+      0.58,
+      0.59,
+      0.6,
+      0.61,
+      0.62,
+      0.63,
+      0.64,
+      0.65,
+      0.66,
+      0.67,
+      0.68,
+      0.69,
+      0.7,
+      0.71,
+      0.72,
+      0.73,
+      0.74,
+      0.75,
+      0.76,
+      0.77,
+      0.78,
+      0.79,
+      0.8,
+      0.81,
+      0.82,
+      0.83,
+      0.84,
+      0.85,
+      0.86,
+      0.87,
+      0.88,
+      0.89,
+      0.9,
+      0.91,
+      0.92,
+      0.93,
+      0.94,
+      0.95,
+      0.96,
+      0.97,
+      0.98,
+      0.99,
+      0.991,
+      0.992,
+      0.993,
+      0.994,
+      0.995,
+      0.996,
+      0.997,
+      0.998,
+      0.999
+    ],
+    "EXP_NAME": "lse",
+    "FIXED_POS_WEIGHT": 3.0,
+    "FOCAL_ALPHA": null,
+    "FOCAL_GAMMA": 2.0,
+    "GRADIENT_ACCUMULATION_STEPS": 1,
+    "GRAD_CLIP": 1.0,
+    "GRAD_CLIP_NORM": 1.0,
+    "HIDDEN_SIZE": 768,
+    "INPUT_MODE": "raw_text+charges",
+    "LAMBDA_AUX": 0.2,
+    "LAMBDA_CASE_CL": 0.1,
+    "LAMBDA_ELEMENT_CL": 0.15,
+    "LAMBDA_MATCH": 0.1,
+    "LAMBDA_PATH_CL": 0.1,
+    "LAMBDA_RANKING": 1.0,
+    "LEARNING_RATE": 2e-05,
+    "LR": 2e-05,
+    "MATCH_LOSS_TYPE": "bce",
+    "MAX_EDGES": 256,
+    "MAX_NODES": 64,
+    "MAX_PATHS": 8,
+    "MAX_PATH_LEN": 6,
+    "MAX_SEQ_LEN": 128,
+    "MAX_TEXT_CHARS": 4000,
+    "MIN_CANDIDATES_WARN": 10,
+    "NEGATIVE_SETTING": "full",
+    "NODE_DIM": 256,
+    "NUM_CHARGES": 200,
+    "NUM_LAWS": 200,
+    "NUM_NODE_TYPES": 6,
+    "NUM_RELATIONS": 8,
+    "NUM_WORKERS": 2,
+    "PATH_MARGIN": 0.3,
+    "PERSISTENT_WORKERS": true,
+    "PIN_MEMORY": true,
+    "POSITIVE_WEIGHT_MULTIPLIER": 1.0,
+    "POS_WEIGHT": null,
+    "POS_WEIGHT_CLIP": 10.0,
+    "POS_WEIGHT_MODE": "none",
+    "PRECISION_KS": [
+      5,
+      10
+    ],
+    "PRIMARY_METRIC": "ndcg@10",
+    "PRIMARY_METRIC_MODE": "max",
+    "RANKING_COUNTERFACTUAL_NEG_WEIGHT": 2.5,
+    "RANKING_EASY_NEG_WEIGHT": 1.0,
+    "RANKING_KS": [
+      1,
+      3,
+      5,
+      10,
+      20,
+      30
+    ],
+    "RANKING_MARGIN": 0.2,
+    "TEST_NEGATIVE_SETTING": "full",
+    "TRAIN_NEGATIVE_SETTING": "full",
+    "USE_AMP": true,
+    "USE_PAIR_TYPE_WEIGHT": true,
+    "USE_POS_WEIGHT": false,
+    "USE_QUERY_BATCH_SAMPLER": true,
+    "USE_VAL_THRESHOLD_FOR_TEST": true,
+    "VAL_NEGATIVE_SETTING": "full",
+    "WEIGHT_DECAY": 0.01
+  },
+  "folds": [
+    {
+      "fold_index": 1,
+      "roles": {
+        "train": [
+          "query_0",
+          "query_1",
+          "query_2",
+          "query_3",
+          "query_7",
+          "query_8",
+          "query_10",
+          "query_12",
+          "query_13",
+          "query_16",
+          "query_17",
+          "query_18",
+          "query_19",
+          "query_21",
+          "query_22",
+          "query_24",
+          "query_27",
+          "query_221",
+          "query_259",
+          "query_706",
+          "query_836",
+          "query_837",
+          "query_861",
+          "query_1355",
+          "query_1405",
+          "query_1430",
+          "query_1972",
+          "query_1978",
+          "query_2132",
+          "query_2143",
+          "query_2186",
+          "query_2198",
+          "query_2203",
+          "query_2361",
+          "query_2387",
+          "query_2403",
+          "query_3228",
+          "query_3342",
+          "query_3746",
+          "query_3765",
+          "query_3814",
+          "query_3862",
+          "query_4719",
+          "query_4738",
+          "query_4794",
+          "query_4829",
+          "query_4847",
+          "query_4863",
+          "query_4873",
+          "query_5156",
+          "query_5187",
+          "query_5193",
+          "query_5223",
+          "query_5239",
+          "query_5504",
+          "query_6282",
+          "query_6394",
+          "query_6700",
+          "query_6775",
+          "query_6816",
+          "query_6905",
+          "query_6909",
+          "query_6917",
+          "query_-3859",
+          "query_-5180"
+        ],
+        "early_stop": [
+          "query_11",
+          "query_29",
+          "query_2331",
+          "query_4023",
+          "query_4852",
+          "query_5511",
+          "query_6072",
+          "query_6409",
+          "query_6432",
+          "query_6652"
+        ],
+        "calibration": [
+          "query_6",
+          "query_9",
+          "query_15",
+          "query_20",
+          "query_25",
+          "query_1325",
+          "query_2373",
+          "query_6046",
+          "query_6081",
+          "query_-991"
+        ],
+        "test": [
+          "query_4",
+          "query_5",
+          "query_14",
+          "query_23",
+          "query_26",
+          "query_28",
+          "query_330",
+          "query_883",
+          "query_2174",
+          "query_2430",
+          "query_3805",
+          "query_3817",
+          "query_3878",
+          "query_3943",
+          "query_3952",
+          "query_4891",
+          "query_5561",
+          "query_6094",
+          "query_6706",
+          "query_6820",
+          "query_-1071",
+          "query_-743"
+        ]
+      }
+    },
+    {
+      "fold_index": 2,
+      "roles": {
+        "train": [
+          "query_0",
+          "query_3",
+          "query_5",
+          "query_7",
+          "query_9",
+          "query_11",
+          "query_12",
+          "query_13",
+          "query_14",
+          "query_15",
+          "query_16",
+          "query_17",
+          "query_20",
+          "query_22",
+          "query_23",
+          "query_26",
+          "query_221",
+          "query_836",
+          "query_837",
+          "query_861",
+          "query_883",
+          "query_1325",
+          "query_1405",
+          "query_1430",
+          "query_1972",
+          "query_2143",
+          "query_2174",
+          "query_2186",
+          "query_2331",
+          "query_2361",
+          "query_2373",
+          "query_2387",
+          "query_2430",
+          "query_3342",
+          "query_3765",
+          "query_3817",
+          "query_3878",
+          "query_3943",
+          "query_3952",
+          "query_4719",
+          "query_4738",
+          "query_4794",
+          "query_4829",
+          "query_4852",
+          "query_4873",
+          "query_5156",
+          "query_5187",
+          "query_5193",
+          "query_5504",
+          "query_5511",
+          "query_6046",
+          "query_6081",
+          "query_6094",
+          "query_6282",
+          "query_6394",
+          "query_6409",
+          "query_6652",
+          "query_6700",
+          "query_6706",
+          "query_6775",
+          "query_6820",
+          "query_6905",
+          "query_6909",
+          "query_6917",
+          "query_-991"
+        ],
+        "early_stop": [
+          "query_18",
+          "query_19",
+          "query_330",
+          "query_2132",
+          "query_3805",
+          "query_3862",
+          "query_4863",
+          "query_4891",
+          "query_-5180",
+          "query_-743"
+        ],
+        "calibration": [
+          "query_4",
+          "query_21",
+          "query_27",
+          "query_28",
+          "query_2198",
+          "query_3746",
+          "query_3814",
+          "query_5561",
+          "query_-1071",
+          "query_-3859"
+        ],
+        "test": [
+          "query_1",
+          "query_2",
+          "query_6",
+          "query_8",
+          "query_10",
+          "query_24",
+          "query_25",
+          "query_29",
+          "query_259",
+          "query_706",
+          "query_1355",
+          "query_1978",
+          "query_2203",
+          "query_2403",
+          "query_3228",
+          "query_4023",
+          "query_4847",
+          "query_5223",
+          "query_5239",
+          "query_6072",
+          "query_6432",
+          "query_6816"
+        ]
+      }
+    },
+    {
+      "fold_index": 3,
+      "roles": {
+        "train": [
+          "query_0",
+          "query_1",
+          "query_2",
+          "query_3",
+          "query_4",
+          "query_5",
+          "query_6",
+          "query_8",
+          "query_9",
+          "query_10",
+          "query_11",
+          "query_12",
+          "query_16",
+          "query_18",
+          "query_19",
+          "query_20",
+          "query_24",
+          "query_26",
+          "query_28",
+          "query_29",
+          "query_221",
+          "query_259",
+          "query_330",
+          "query_706",
+          "query_861",
+          "query_883",
+          "query_1325",
+          "query_1355",
+          "query_1972",
+          "query_1978",
+          "query_2198",
+          "query_2203",
+          "query_2387",
+          "query_2403",
+          "query_2430",
+          "query_3228",
+          "query_3746",
+          "query_3814",
+          "query_3817",
+          "query_3862",
+          "query_3943",
+          "query_3952",
+          "query_4023",
+          "query_4719",
+          "query_4738",
+          "query_4852",
+          "query_5187",
+          "query_5193",
+          "query_5223",
+          "query_5239",
+          "query_5511",
+          "query_5561",
+          "query_6046",
+          "query_6072",
+          "query_6094",
+          "query_6282",
+          "query_6432",
+          "query_6652",
+          "query_6700",
+          "query_6706",
+          "query_6816",
+          "query_6820",
+          "query_-1071",
+          "query_-5180",
+          "query_-743",
+          "query_-991"
+        ],
+        "early_stop": [
+          "query_14",
+          "query_17",
+          "query_23",
+          "query_25",
+          "query_836",
+          "query_4847",
+          "query_4891",
+          "query_6775",
+          "query_6909",
+          "query_-3859"
+        ],
+        "calibration": [
+          "query_2132",
+          "query_2174",
+          "query_2331",
+          "query_3765",
+          "query_3805",
+          "query_3878",
+          "query_4794",
+          "query_5156",
+          "query_6081",
+          "query_6905"
+        ],
+        "test": [
+          "query_7",
+          "query_13",
+          "query_15",
+          "query_21",
+          "query_22",
+          "query_27",
+          "query_837",
+          "query_1405",
+          "query_1430",
+          "query_2143",
+          "query_2186",
+          "query_2361",
+          "query_2373",
+          "query_3342",
+          "query_4829",
+          "query_4863",
+          "query_4873",
+          "query_5504",
+          "query_6394",
+          "query_6409",
+          "query_6917"
+        ]
+      }
+    },
+    {
+      "fold_index": 4,
+      "roles": {
+        "train": [
+          "query_0",
+          "query_1",
+          "query_2",
+          "query_3",
+          "query_5",
+          "query_6",
+          "query_7",
+          "query_10",
+          "query_14",
+          "query_15",
+          "query_17",
+          "query_21",
+          "query_22",
+          "query_23",
+          "query_24",
+          "query_25",
+          "query_26",
+          "query_221",
+          "query_706",
+          "query_837",
+          "query_861",
+          "query_883",
+          "query_1325",
+          "query_1355",
+          "query_1405",
+          "query_1978",
+          "query_2143",
+          "query_2174",
+          "query_2186",
+          "query_2198",
+          "query_2203",
+          "query_2361",
+          "query_2373",
+          "query_2387",
+          "query_2403",
+          "query_2430",
+          "query_3228",
+          "query_3805",
+          "query_3817",
+          "query_3943",
+          "query_3952",
+          "query_4719",
+          "query_4738",
+          "query_4829",
+          "query_4847",
+          "query_4863",
+          "query_4873",
+          "query_4891",
+          "query_5156",
+          "query_5187",
+          "query_5223",
+          "query_5239",
+          "query_5504",
+          "query_5561",
+          "query_6046",
+          "query_6072",
+          "query_6094",
+          "query_6394",
+          "query_6409",
+          "query_6432",
+          "query_6706",
+          "query_6775",
+          "query_6820",
+          "query_-1071",
+          "query_-5180",
+          "query_-743"
+        ],
+        "early_stop": [
+          "query_4",
+          "query_8",
+          "query_29",
+          "query_259",
+          "query_1430",
+          "query_3342",
+          "query_3765",
+          "query_3878",
+          "query_4023",
+          "query_4794"
+        ],
+        "calibration": [
+          "query_13",
+          "query_19",
+          "query_27",
+          "query_28",
+          "query_330",
+          "query_5511",
+          "query_6816",
+          "query_6905",
+          "query_6917",
+          "query_-991"
+        ],
+        "test": [
+          "query_9",
+          "query_11",
+          "query_12",
+          "query_16",
+          "query_18",
+          "query_20",
+          "query_836",
+          "query_1972",
+          "query_2132",
+          "query_2331",
+          "query_3746",
+          "query_3814",
+          "query_3862",
+          "query_4852",
+          "query_5193",
+          "query_6081",
+          "query_6282",
+          "query_6652",
+          "query_6700",
+          "query_6909",
+          "query_-3859"
+        ]
+      }
+    },
+    {
+      "fold_index": 5,
+      "roles": {
+        "train": [
+          "query_2",
+          "query_4",
+          "query_5",
+          "query_6",
+          "query_8",
+          "query_10",
+          "query_11",
+          "query_13",
+          "query_14",
+          "query_18",
+          "query_20",
+          "query_21",
+          "query_23",
+          "query_24",
+          "query_25",
+          "query_26",
+          "query_27",
+          "query_28",
+          "query_330",
+          "query_706",
+          "query_836",
+          "query_837",
+          "query_1405",
+          "query_1430",
+          "query_1972",
+          "query_2132",
+          "query_2203",
+          "query_2331",
+          "query_2361",
+          "query_2373",
+          "query_2403",
+          "query_2430",
+          "query_3228",
+          "query_3342",
+          "query_3746",
+          "query_3805",
+          "query_3814",
+          "query_3817",
+          "query_3878",
+          "query_3943",
+          "query_3952",
+          "query_4847",
+          "query_4852",
+          "query_4863",
+          "query_4873",
+          "query_5193",
+          "query_5223",
+          "query_5239",
+          "query_5561",
+          "query_6072",
+          "query_6081",
+          "query_6094",
+          "query_6282",
+          "query_6394",
+          "query_6409",
+          "query_6432",
+          "query_6652",
+          "query_6700",
+          "query_6706",
+          "query_6816",
+          "query_6820",
+          "query_6909",
+          "query_6917",
+          "query_-1071",
+          "query_-3859",
+          "query_-743"
+        ],
+        "early_stop": [
+          "query_1",
+          "query_9",
+          "query_15",
+          "query_16",
+          "query_22",
+          "query_883",
+          "query_1355",
+          "query_2143",
+          "query_2174",
+          "query_3862"
+        ],
+        "calibration": [
+          "query_7",
+          "query_12",
+          "query_29",
+          "query_259",
+          "query_1978",
+          "query_2186",
+          "query_4023",
+          "query_4829",
+          "query_4891",
+          "query_5504"
+        ],
+        "test": [
+          "query_0",
+          "query_3",
+          "query_17",
+          "query_19",
+          "query_221",
+          "query_861",
+          "query_1325",
+          "query_2198",
+          "query_2387",
+          "query_3765",
+          "query_4719",
+          "query_4738",
+          "query_4794",
+          "query_5156",
+          "query_5187",
+          "query_5511",
+          "query_6046",
+          "query_6775",
+          "query_6905",
+          "query_-5180",
+          "query_-991"
+        ]
+      }
+    }
+  ],
+  "source_sha256": {
+    "cases.jsonl": "38394593b66a2e2e0bc7ae94a683ca7976b0c56e10bbdd817d64b2bb86db79a4",
+    "train_pairs.jsonl": "eee69528f3d85631f45819ef3c1f9f657c41ddecaef7724c609498ed39acf98d",
+    "val_pairs.jsonl": "0de422bac9916d116699c36c3ec2a06e228f2f0723493007c38c703aca5fed29",
+    "test_pairs.jsonl": "b720b60c1fbf63fe1768fbcc111b7d1119bffa29672bca42bda26533d9a43ee4",
+    "split_report.json": "ad8eecd0222cc4b7a06409690f8260f1ea4940550ba022506fecd6adaef0b56f"
+  },
+  "server_source_paths": {
+    "cases.jsonl": "/home/lijianyi/CECG-data/lecard_rank_splits_full_20261111/cases.jsonl",
+    "train_pairs.jsonl": "/home/lijianyi/CECG-data/lecard_rank_splits_full_20261111/train_pairs.jsonl",
+    "val_pairs.jsonl": "/home/lijianyi/CECG-data/lecard_rank_splits_full_20261111/val_pairs.jsonl",
+    "test_pairs.jsonl": "/home/lijianyi/CECG-data/lecard_rank_splits_full_20261111/test_pairs.jsonl",
+    "split_report.json": "/home/lijianyi/CECG-data/lecard_rank_splits_full_20261111/split_report.json"
+  },
+  "source_identity_basis": "Server source bytes recorded by the audited no-interaction run. Its five effective split-manifest hashes equal original full LSE. Every new run must independently reproduce those hashes.",
+  "split_manifest_sha256": {
+    "1": "388225bc3b7af56607f05b651e9761e2a719796f9640bd131bcdfecca8a389f7",
+    "2": "fad5ee6afeeb79e37110cb96b0c4c3356c7299edc395e7b5a233f68e5ce2b20d",
+    "3": "4265fb1ff237ee9c41fdc6c42013aef96e17858c1a6267b365536d64da0f5665",
+    "4": "8970b83bd84fbff6a87265ae4bc0eebe253516dea14a6b1de8bb8eee65dcbc62",
+    "5": "f9fdbe1d1abdd63d19723f2c9395e407a858293d48a753bef2c4c57bb5866455"
+  },
+  "original_code_sha256": {
+    "run_lecard_nested_cv.py": "506eeb914468ab743dfca5635747b0799ff904c48b34dfa7b6fdd6d804b340c2",
+    "train_lse.py": "2f6bcefbc6bfc32ea5a44e34a6c1519753f016886b489b19bee1e20d175b1a80",
+    "eval_fusion.py": "17f06e5ff54443d381616e2d7c0b48f733d0cebfd2f051a18081d4d7649b1738",
+    "recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "config.py": "8c2832822760a9b940be43ab23f72d56b3a9edfb97622be774d888d0d897d0d4",
+    "data.py": "e553b6e2cbc818962feea3023e38ab1300c61bff071db919133342615f3437e0",
+    "lse_model.py": "b95fa73943d732899ff33630e1d3b2c64fc4e8e7e2d852102ff74a888052b6ce",
+    "losses.py": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+    "schema.py": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+    "checkpoint_init.py": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd"
+  },
+  "lexical_scores_sha256": "56c8e22cedb7ca39094c90b4a85471b558064e7432badb2b2fc3644695b9b385",
+  "evidence_sha256": {
+    "待核查结果\\lecard_nested_cv_preflight_final_20261111\\manifest.json": "5a1ed802b7549cb5e1dd658d0a36a307af8759ecfadb328fcbdd16c3c5a6b7f2",
+    "待核查结果\\summary.json": "d587c9e771fbd3548dfd0c3cc237a6295568d9c9c83ab62259e5a0d630a525f4",
+    "待核查结果\\lecard_no_interaction_20261113\\summary.json": "43d0c0b1d0d820148010c486bd4983f238da2b3174f8fd080a7478d19afabd45",
+    "待核查结果\\lecard_no_interaction_20261113\\manifest.json": "0946da423b48d7523dd7d43f148008429ff6979efcfd9d2ff2a03718ded21a27"
+  },
+  "original_score_sources_sha256": {
+    "待核查结果\\lecard_cv_calibration\\fold_1\\calibration_scores.json": "b1632026c52aed8c55709b332689948cbcc9b5294eb69c663820255956fad848",
+    "待核查结果\\lecard_cv_calibration\\fold_1\\test_scores.json": "d1a043009090e522db6938e07290a6b935de6eeffff7060cf44694f2cb761245",
+    "待核查结果\\lecard_cv_calibration\\fold_2\\calibration_scores.json": "eaa38a45027adef55930682c407fe7ec9f9153052f0ae616bb1490ddac0abc04",
+    "待核查结果\\lecard_cv_calibration\\fold_2\\test_scores.json": "731750a4acaf24553dc87ded443fae18d4f55bb686016268e5bfcec434786203",
+    "待核查结果\\lecard_cv_calibration\\fold_3\\calibration_scores.json": "c75cf10cf387e8b0617fe1cf4d32bcb9ef62aa163c320e87901757d322353a8d",
+    "待核查结果\\lecard_cv_calibration\\fold_3\\test_scores.json": "0307ce8954007fdf6535d6d0af4721048913e9b5615d092635a3e5530b3487c2",
+    "待核查结果\\lecard_cv_calibration\\fold_4\\calibration_scores.json": "97e47107361ef81c9e9c88c3ee980c53f8eea4fb16b47aa01788c681ee6ae088",
+    "待核查结果\\lecard_cv_calibration\\fold_4\\test_scores.json": "b4e0a06bbda2c4bc7be2b11528cf2d432e2e77a0b012c1de755bb83d8499f9d8",
+    "待核查结果\\lecard_cv_calibration\\fold_5\\calibration_scores.json": "edb08f21b4a66ce1ef00106066efa8b53074df05843ee88505bf38e228aeaff7",
+    "待核查结果\\lecard_cv_calibration\\fold_5\\test_scores.json": "2c593a8730525a6b3991e4e382ce825e197646239b4f0a3339bb44012ff532c9"
+  },
+  "candidate_relevance_crosscheck_sha256": {
+    "待核查结果\\lecard_rank_splits_full_20261111\\train_pairs.jsonl": "8bde442d13354dbfb8f37d9b74d737cff943ddf4b439f75f7364d09cb449ddb6",
+    "待核查结果\\lecard_rank_splits_full_20261111\\val_pairs.jsonl": "bb01a813f07defba248d88822cfa67c84dbad5daaf531b82f114f9a5c61df3f7",
+    "待核查结果\\lecard_rank_splits_full_20261111\\test_pairs.jsonl": "829cbab70432dd9be03822049b4486dc6c4330dbee37965b10388e9e626a5384"
+  },
+  "original_seed42_metrics": {
+    "bm25": {
+      "map": {
+        "fold_mean": 0.7682067208601319,
+        "fold_std": 0.03735166079633033,
+        "pooled_query_mean": 0.7683854319634735
+      },
+      "ndcg@10": {
+        "fold_mean": 0.6170933133902833,
+        "fold_std": 0.05911417497491097,
+        "pooled_query_mean": 0.6179484299736182
+      },
+      "ndcg@20": {
+        "fold_mean": 0.6648709266998386,
+        "fold_std": 0.04320137409582851,
+        "pooled_query_mean": 0.6654010185974163
+      },
+      "ndcg@30": {
+        "fold_mean": 0.7178051026187099,
+        "fold_std": 0.039428577577734304,
+        "pooled_query_mean": 0.718293997636003
+      }
+    },
+    "tfidf": {
+      "map": {
+        "fold_mean": 0.8423233707973379,
+        "fold_std": 0.011362476932928998,
+        "pooled_query_mean": 0.8422337691407981
+      },
+      "ndcg@10": {
+        "fold_mean": 0.6823598442873444,
+        "fold_std": 0.02815521040829659,
+        "pooled_query_mean": 0.6827251128259113
+      },
+      "ndcg@20": {
+        "fold_mean": 0.7363797960840963,
+        "fold_std": 0.021591165358441605,
+        "pooled_query_mean": 0.7365376019754759
+      },
+      "ndcg@30": {
+        "fold_mean": 0.7824869110879332,
+        "fold_std": 0.023098107966996642,
+        "pooled_query_mean": 0.7826994352721987
+      }
+    },
+    "charge_jaccard": {
+      "map": {
+        "fold_mean": 0.5077576215761549,
+        "fold_std": 0.049389682501064826,
+        "pooled_query_mean": 0.5080252248204057
+      },
+      "ndcg@10": {
+        "fold_mean": 0.5034016569402449,
+        "fold_std": 0.06960590911180202,
+        "pooled_query_mean": 0.5032874474856961
+      },
+      "ndcg@20": {
+        "fold_mean": 0.49628137518646626,
+        "fold_std": 0.06511400247695072,
+        "pooled_query_mean": 0.4961715857232073
+      },
+      "ndcg@30": {
+        "fold_mean": 0.5118098413264731,
+        "fold_std": 0.05352997513682639,
+        "pooled_query_mean": 0.511749980914809
+      }
+    },
+    "model": {
+      "map": {
+        "fold_mean": 0.7523387307997281,
+        "fold_std": 0.03564434427869952,
+        "pooled_query_mean": 0.7520977240596256
+      },
+      "ndcg@10": {
+        "fold_mean": 0.5998521476252612,
+        "fold_std": 0.04908084179878783,
+        "pooled_query_mean": 0.5992505228265317
+      },
+      "ndcg@20": {
+        "fold_mean": 0.6472277807901177,
+        "fold_std": 0.03974244505535858,
+        "pooled_query_mean": 0.6467094788196535
+      },
+      "ndcg@30": {
+        "fold_mean": 0.7004595807754412,
+        "fold_std": 0.03815415377757683,
+        "pooled_query_mean": 0.6999797928275512
+      }
+    },
+    "fusion_bm25_charge_jaccard": {
+      "map": {
+        "fold_mean": 0.792122022531704,
+        "fold_std": 0.018842306756016405,
+        "pooled_query_mean": 0.7921174632028177
+      },
+      "ndcg@10": {
+        "fold_mean": 0.6873505903240446,
+        "fold_std": 0.034969044584284195,
+        "pooled_query_mean": 0.6875183187568644
+      },
+      "ndcg@20": {
+        "fold_mean": 0.7264693727359628,
+        "fold_std": 0.027137551767474052,
+        "pooled_query_mean": 0.7264900496519265
+      },
+      "ndcg@30": {
+        "fold_mean": 0.7636855089435288,
+        "fold_std": 0.022559990360004688,
+        "pooled_query_mean": 0.7638112388786711
+      }
+    },
+    "fusion_bm25_model": {
+      "map": {
+        "fold_mean": 0.8071894475982638,
+        "fold_std": 0.02430602110875184,
+        "pooled_query_mean": 0.8074282806117618
+      },
+      "ndcg@10": {
+        "fold_mean": 0.6625448711912242,
+        "fold_std": 0.03361207796833886,
+        "pooled_query_mean": 0.6628932054583335
+      },
+      "ndcg@20": {
+        "fold_mean": 0.7138404155609342,
+        "fold_std": 0.028098842009894893,
+        "pooled_query_mean": 0.7141238782858688
+      },
+      "ndcg@30": {
+        "fold_mean": 0.7618562642211067,
+        "fold_std": 0.030245632323074544,
+        "pooled_query_mean": 0.7621202923546956
+      }
+    },
+    "fusion_bm25_charge_jaccard_model": {
+      "map": {
+        "fold_mean": 0.822058687121443,
+        "fold_std": 0.03245957965345498,
+        "pooled_query_mean": 0.822016794159627
+      },
+      "ndcg@10": {
+        "fold_mean": 0.7016147318186979,
+        "fold_std": 0.04844309591952897,
+        "pooled_query_mean": 0.7017099455634557
+      },
+      "ndcg@20": {
+        "fold_mean": 0.7456454427272252,
+        "fold_std": 0.03933770272319403,
+        "pooled_query_mean": 0.7457684684045354
+      },
+      "ndcg@30": {
+        "fold_mean": 0.7858019586275842,
+        "fold_std": 0.03678115754875153,
+        "pooled_query_mean": 0.7859994971169456
+      }
+    },
+    "fusion_tfidf_charge_jaccard": {
+      "map": {
+        "fold_mean": 0.8323414054591814,
+        "fold_std": 0.007896903186946422,
+        "pooled_query_mean": 0.8323238447600765
+      },
+      "ndcg@10": {
+        "fold_mean": 0.6995606875281387,
+        "fold_std": 0.03508897284654258,
+        "pooled_query_mean": 0.6997045934244944
+      },
+      "ndcg@20": {
+        "fold_mean": 0.7481121841826932,
+        "fold_std": 0.029545653400825333,
+        "pooled_query_mean": 0.7480369099114749
+      },
+      "ndcg@30": {
+        "fold_mean": 0.7917983868593025,
+        "fold_std": 0.02457925005706234,
+        "pooled_query_mean": 0.7918603685636073
+      }
+    },
+    "fusion_tfidf_model": {
+      "map": {
+        "fold_mean": 0.8580540615516423,
+        "fold_std": 0.035702476492587724,
+        "pooled_query_mean": 0.8580005810586473
+      },
+      "ndcg@10": {
+        "fold_mean": 0.7110877055100192,
+        "fold_std": 0.03376905314971784,
+        "pooled_query_mean": 0.7111579831921803
+      },
+      "ndcg@20": {
+        "fold_mean": 0.757618514558662,
+        "fold_std": 0.031665865911960876,
+        "pooled_query_mean": 0.7576569114975369
+      },
+      "ndcg@30": {
+        "fold_mean": 0.8015152871270906,
+        "fold_std": 0.03238184544342052,
+        "pooled_query_mean": 0.8017367713991315
+      }
+    },
+    "fusion_tfidf_charge_jaccard_model": {
+      "map": {
+        "fold_mean": 0.8467189735752377,
+        "fold_std": 0.04666680928678924,
+        "pooled_query_mean": 0.8468122729246076
+      },
+      "ndcg@10": {
+        "fold_mean": 0.7073327179677517,
+        "fold_std": 0.04817290415470531,
+        "pooled_query_mean": 0.7073387141736154
+      },
+      "ndcg@20": {
+        "fold_mean": 0.7513195914988389,
+        "fold_std": 0.044451422821778615,
+        "pooled_query_mean": 0.7514612665113625
+      },
+      "ndcg@30": {
+        "fold_mean": 0.7993042469736208,
+        "fold_std": 0.04463735804860154,
+        "pooled_query_mean": 0.799575695684811
+      }
+    },
+    "selected_lexical": {
+      "map": {
+        "fold_mean": 0.8423233707973379,
+        "fold_std": 0.011362476932928998,
+        "pooled_query_mean": 0.8422337691407981
+      },
+      "ndcg@10": {
+        "fold_mean": 0.6823598442873444,
+        "fold_std": 0.02815521040829659,
+        "pooled_query_mean": 0.6827251128259113
+      },
+      "ndcg@20": {
+        "fold_mean": 0.7363797960840963,
+        "fold_std": 0.021591165358441605,
+        "pooled_query_mean": 0.7365376019754759
+      },
+      "ndcg@30": {
+        "fold_mean": 0.7824869110879332,
+        "fold_std": 0.023098107966996642,
+        "pooled_query_mean": 0.7826994352721987
+      }
+    },
+    "selected_lexical_plus_charge": {
+      "map": {
+        "fold_mean": 0.8323414054591814,
+        "fold_std": 0.007896903186946422,
+        "pooled_query_mean": 0.8323238447600765
+      },
+      "ndcg@10": {
+        "fold_mean": 0.6995606875281387,
+        "fold_std": 0.03508897284654258,
+        "pooled_query_mean": 0.6997045934244944
+      },
+      "ndcg@20": {
+        "fold_mean": 0.7481121841826932,
+        "fold_std": 0.029545653400825333,
+        "pooled_query_mean": 0.7480369099114749
+      },
+      "ndcg@30": {
+        "fold_mean": 0.7917983868593025,
+        "fold_std": 0.02457925005706234,
+        "pooled_query_mean": 0.7918603685636073
+      }
+    },
+    "selected_lexical_plus_lse": {
+      "map": {
+        "fold_mean": 0.8580540615516423,
+        "fold_std": 0.035702476492587724,
+        "pooled_query_mean": 0.8580005810586473
+      },
+      "ndcg@10": {
+        "fold_mean": 0.7110877055100192,
+        "fold_std": 0.03376905314971784,
+        "pooled_query_mean": 0.7111579831921803
+      },
+      "ndcg@20": {
+        "fold_mean": 0.757618514558662,
+        "fold_std": 0.031665865911960876,
+        "pooled_query_mean": 0.7576569114975369
+      },
+      "ndcg@30": {
+        "fold_mean": 0.8015152871270906,
+        "fold_std": 0.03238184544342052,
+        "pooled_query_mean": 0.8017367713991315
+      }
+    },
+    "selected_lexical_three_way": {
+      "map": {
+        "fold_mean": 0.8467189735752377,
+        "fold_std": 0.04666680928678924,
+        "pooled_query_mean": 0.8468122729246076
+      },
+      "ndcg@10": {
+        "fold_mean": 0.7073327179677517,
+        "fold_std": 0.04817290415470531,
+        "pooled_query_mean": 0.7073387141736154
+      },
+      "ndcg@20": {
+        "fold_mean": 0.7513195914988389,
+        "fold_std": 0.044451422821778615,
+        "pooled_query_mean": 0.7514612665113625
+      },
+      "ndcg@30": {
+        "fold_mean": 0.7993042469736208,
+        "fold_std": 0.04463735804860154,
+        "pooled_query_mean": 0.799575695684811
+      }
+    },
+    "lexical_calibrated": {
+      "map": {
+        "fold_mean": 0.8467189735752377,
+        "fold_std": 0.04666680928678924,
+        "pooled_query_mean": 0.8468122729246076
+      },
+      "ndcg@10": {
+        "fold_mean": 0.7073327179677517,
+        "fold_std": 0.04817290415470531,
+        "pooled_query_mean": 0.7073387141736154
+      },
+      "ndcg@20": {
+        "fold_mean": 0.7513195914988389,
+        "fold_std": 0.044451422821778615,
+        "pooled_query_mean": 0.7514612665113625
+      },
+      "ndcg@30": {
+        "fold_mean": 0.7993042469736208,
+        "fold_std": 0.04463735804860154,
+        "pooled_query_mean": 0.799575695684811
+      }
+    }
+  },
+  "original_seed42_epochs": {
+    "1": 6,
+    "2": 6,
+    "3": 7,
+    "4": 5,
+    "5": 7
+  },
+  "encoder_identity_note": "Reuse the original server model directory. Seed-42 encoder file hashes are unavailable; new hashes are prospective."
+}

@@ -1,0 +1,15 @@
+{
+  "protocol": "lecardv2_seed43_zero_lse_cpu_cost_v1",
+  "file_sha256": {
+    "run_lecardv2_cost_benchmark.py": "45fd76b4583397fc983348780d5a43daa3387fdb2853868aadd65758e87bae9c",
+    "reference.json": "1a052abda37575a6dd6233c71e34854a01d68d154ed6c84e7e50938febd89b79",
+    "使用说明.md": "d9fa696e9163e14fce46db2259edc4732debfeaa4e4593e21b24fd3ba244ac69",
+    "eval_fusion.py": "71c276094c3034c21826d0b41512992fb075d8a35b6f2899fd756279b35ce9df",
+    "recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010"
+  },
+  "builder_sha256": "247a4fc3cf48c14db75fc6b0ec5947436140d92893faf8e9fa3eff11c4203811",
+  "source_audit_sha256": "4f7fb098af40076d111b053e63b0152d6a8f6ebdc1bff911cb1c12fdb2bb0feb",
+  "source_audit_path": "D:\\案例匹配工作\\LSE论文\\待核查结果\\lecardv2_seed43_bs96_audit_20261118\\audit.json",
+  "server_benchmark_performed": false,
+  "training_performed": false
+}

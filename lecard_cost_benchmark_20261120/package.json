@@ -1,0 +1,23 @@
+{
+  "protocol": "lecard_seed43_existing_pair_forward_cost_v1",
+  "file_sha256": {
+    "run_lecard_cost_benchmark.py": "84e98cb71e9c548c41aa744a5d745707958d951f0869e68436df9f1b98ebf566",
+    "reference.json": "79c4c8d76b1573dc7c21bfca6e913ad64617a557c7b66a44fe3a5b1f788d4e26",
+    "使用说明.md": "a15f51de8b038646ea4f7912cbf3b89b5b7d9480aa610630db9899171276c48e",
+    "run_lecard_nested_cv.py": "506eeb914468ab743dfca5635747b0799ff904c48b34dfa7b6fdd6d804b340c2",
+    "train_lse.py": "2f6bcefbc6bfc32ea5a44e34a6c1519753f016886b489b19bee1e20d175b1a80",
+    "eval_fusion.py": "17f06e5ff54443d381616e2d7c0b48f733d0cebfd2f051a18081d4d7649b1738",
+    "recalibrate_cached_fusion.py": "0f5a07345ebcaf7cbaacbee476d701a4481bb50a497150ca6cf20caec8f6c010",
+    "config.py": "8c2832822760a9b940be43ab23f72d56b3a9edfb97622be774d888d0d897d0d4",
+    "data.py": "e553b6e2cbc818962feea3023e38ab1300c61bff071db919133342615f3437e0",
+    "lse_model.py": "b95fa73943d732899ff33630e1d3b2c64fc4e8e7e2d852102ff74a888052b6ce",
+    "losses.py": "8de5210d1b4c18a7afbc0cf9faf3617ea2ba6616dc3e02e9515ef685c0ad41e4",
+    "schema.py": "0366234cd86da0afe43f8ddeb2d34c7d18bf74bbf78784b694951ea5d3660809",
+    "checkpoint_init.py": "15962c0feebe6c55f0cfb464e765353d5d31a2df901f201cecaa4caa17936bbd"
+  },
+  "source_audit_path": "D:\\案例匹配工作\\LSE论文\\待核查结果\\lecard_seed43_audit_20261120\\audit.json",
+  "source_audit_sha256": "87c2e29cc08968fac8c988003ae9aba85771a8681ace94a02ffda495303595b9",
+  "builder_sha256": "962d7eef58c44641df8a0ebaceba474398e1078e00a37bb2a0368c70123956bd",
+  "training_performed": false,
+  "server_benchmark_performed": false
+}
