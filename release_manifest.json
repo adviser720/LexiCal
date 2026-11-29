@@ -168,7 +168,7 @@
     "requirements-runtime.txt": "70e83b7aa9ce8de06d5e79caf369360a561109d41e8dfa1ef65e440071fb025b",
     "results/figure3_query_source.csv": "0b36090bfa797bd813d260797516a297ee2030d7f3da471ab971d2fffc0cd460",
     "results/numerical_reference.json": "ae3098a0a4764eb458845d58c1018e3a59287d16bc2c5c3e8f926e607de1c453",
-    "results/paper_tables.json": "c1b948d521ee3097d92d25db76973593d9511b9a0f82bc62ba7b6aa0813ea968",
+    "results/paper_tables.json": "d7c92684ac3aa8715ef8d573ca26dece2c2db35091f910080aa5e2759060c451",
     "results/query_metrics.csv": "0586c791710016beb4442683a9e58acf77c7183d999d0b90fe1d371846bfa621",
     "results/timing_measurements.json": "dd26075c42bf4e47a80f45f3850823b132dbf5e4e5fb2846080a7283f9fa4aac",
     "run_experiment.py": "eab8f4ee29c56f51fee819bde9e99e7e365763bced6ef27024c362e8ffbabb12",
@@ -1336,7 +1336,7 @@
     "results/paper_tables.json": {
       "source": "\u5f85\u6838\u67e5\u7ed3\u679c/unified_experiment_tables_20261122/tables.json",
       "sha256": "81e14a146cac73a307a8914436d6795597d8abc424ed8ebbb2f4ff112fcbc663",
-      "transformation": "Preserve numerical tables; replace paths and omit machine UUID/hostname metadata"
+      "transformation": "Replace paths and omit machine UUID/hostname metadata"
     },
     "results/query_metrics.csv": {
       "transformation": "Numeric-only projection of recorded results",
