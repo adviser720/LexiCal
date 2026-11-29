@@ -19,12 +19,28 @@ python analyze_release.py --output_dir outputs/numerical_replay
 python -B -m unittest discover -s tests -v
 ```
 
-`verify_release.py` checks release hashes, Python syntax, and the manifest.
-`analyze_release.py` recomputes per-seed means, sample SDs, the two main
-paired comparisons, and Holm-adjusted p-values from exported query metrics.
-It also checks every main-table row and the arithmetic of recorded technical
-timing repeats. It checks these against the manuscript's numerical reference. It does not
-recompute neural scores or establish checkpoint provenance.
+`verify_release.py` checks file hashes and Python syntax; it does not
+validate the experimental results. `analyze_release.py` recomputes per-seed
+means, sample SDs, and paired comparisons from exported query metrics,
+checks the recorded timing arithmetic, and compares the replay against
+the archived numerical reference and the main table. It does not recompute
+neural scores or establish checkpoint provenance.
+
+### LeCaRD Table 2 and Table 6
+
+`results/paper_tables.json` transcribes the affected LeCaRD entries in
+Tables 2 and 6 of the manuscript. The archived `results/query_metrics.csv`
+and `results/numerical_reference.json` still describe the runs in
+[`v1.0.0`](https://github.com/adviser720/LexiCal/tree/v1.0.0).
+The manuscript's Cross-Encoder MAP, SAILER NDCG values, and LexiCal means
+and per-seed NDCG@10 differ from those archived runs. Matching per-query
+outputs for these entries have not been verified. The archived LeCaRD
+paired statistics in `paper_tables.json` do not validate the transcribed
+values.
+
+As a result, the main-table comparison in `analyze_release.py` and its
+corresponding test do not pass on this branch. To replay the archived
+runs with their original tables, use the `v1.0.0` tag.
 
 ## Training Environment
 
